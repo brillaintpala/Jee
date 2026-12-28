@@ -43,3 +43,13 @@ All **19 checks passed**:
 - Animations: 7 (added convex-lens lab and dot/cross explorer).
 - Lectures: 7 verified (added Electrostatics PW C9XTw_YuRxc, Optics PW WUpqCGtZkBE, Chemical Equilibrium um79w3u4DTw — each with scope/caveat notes; durations unverified → shown as "—").
 - Remaining honest gaps: per-chapter lecture curation for 47 chapters, PYQ ingestion (needs verified keys), NTA 2027 re-diff, Lighthouse + device pass, SSG for SEO. None are silently claimed done.
+
+## Milestone 4 — Unverified-content warnings (2026-12-28)
+
+User requirement: give the user a warning wherever displayed content is unverified.
+- Site-wide dismissible banner (`#verifyBanner`, session-dismiss) stating lecture metadata was search-found/not watched end-to-end and syllabus is NTA-2026-based pending 2027.
+- Lecture cards: amber `verify-warning` listing precisely which fields are unconfirmed (duration/publish date/language/channel, computed from null/`confirm` fields) + "Unverified — check on YouTube" badge; heading changed from "verified links" to "links found by search, details unverified". Chapters without lectures show a "Not yet verified" warning instead of a bare pending note.
+- Every chapter page: "Verification status" warning (NTA 2026 checked 2026-12-28; treat as unverified against 2027 until re-diffed).
+- Every practice question card (before answering): "Original — not a verified PYQ" badge + explanation.
+- Syllabus manifest page: "Unverified against 2027" warning; home coverage note updated.
+- Regression test added (banner + lecture + chapter + question warnings + styles must exist): suite now **20 checks, all passing**.

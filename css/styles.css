@@ -124,6 +124,14 @@ textarea.note{width:100%;min-height:110px;padding:12px;border:1px solid var(--li
 .math-block{display:block;overflow-x:auto;background:var(--formula-bg);border:1px solid var(--formula-line);border-radius:12px;padding:13px 16px;margin:12px 0;text-align:center}
 .inline-math{white-space:nowrap}
 
+/* unverified-content warnings */
+.verify-banner{display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--warnbg);border-bottom:1px solid var(--formula-line);color:var(--ink);padding:10px 18px;font-size:13.5px;line-height:1.5}
+.verify-banner .btn{flex:none;background:var(--surface)}
+.verify-warning{border:1px solid var(--formula-line);border-left:4px solid #D97706;background:var(--warnbg);border-radius:0 12px 12px 0;padding:10px 14px;margin:10px 0;font-size:14px}
+.verify-warning strong{color:var(--warn)}
+.badge.unverified{background:#FDE68A;color:#92400E;border-color:#F59E0B}
+[data-theme="dark"] .badge.unverified{background:#453007;color:#FCD34D;border-color:#92400E}
+
 /* callouts */
 .callout{border-left:4px solid var(--warn);background:var(--warnbg);border-radius:0 14px 14px 0;padding:14px 18px;margin:16px 0}
 .callout strong{display:block;margin-bottom:5px}

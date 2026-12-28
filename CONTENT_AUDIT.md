@@ -25,7 +25,7 @@ _Status: **deep** = full notes + formula sheet + misconceptions + summary publis
 
 ## Quality gate applied per chapter
 
-Concept-first exposition with derivations where the syllabus demands them, formula interpretation, ≥1 fully worked example, named misconceptions, NCERT mapping checked against the manifest, ≥3 original questions with hints/solutions. Automated enforcement: `node tests/validate-data.js` (19 checks).
+Concept-first exposition with derivations where the syllabus demands them, formula interpretation, ≥1 fully worked example, named misconceptions, NCERT mapping checked against the manifest, ≥3 original questions with hints/solutions. Automated enforcement: `node tests/validate-data.js` (20 checks).
 
 ## Known limitations (tracked, not hidden)
 

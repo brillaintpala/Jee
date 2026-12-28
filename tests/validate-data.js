@@ -1,5 +1,6 @@
 /* Data integrity tests for JEE NOTES. Run: node tests/validate-data.js */
 const assert = require("assert");
+const fs = require("fs");
 const manifest = require("../js/syllabus-data.js");
 const chapters = require("../js/chapters.js");
 require("../js/chapters-part2.js");
@@ -81,5 +82,14 @@ ok(lectures.every((l) => slugs.has(l.chapter)), "every lecture maps to a manifes
 ok(lectures.every((l) => /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{6,}$/.test(l.url)),
   "every lecture URL is a well-formed youtube.com watch link");
 ok(lectures.every((l) => l.verified), "every lecture carries a verification stamp");
+
+/* Unverified-content warnings must stay visible (user requirement, 2026-12-28) */
+const appSrc = fs.readFileSync("js/app.js", "utf8");
+const idxSrc = fs.readFileSync("index.html", "utf8");
+const cssSrc = fs.readFileSync("css/styles.css", "utf8");
+ok(idxSrc.includes('id="verifyBanner"') && appSrc.includes("Unverified details") &&
+   appSrc.includes("Verification status") && appSrc.includes("not a verified PYQ") &&
+   cssSrc.includes(".verify-warning") && cssSrc.includes(".badge.unverified"),
+  "unverified-content warnings present (banner, lecture, chapter, question, styles)");
 
 console.log(`\nAll ${passed} checks passed.`);

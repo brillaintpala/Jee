@@ -45,7 +45,8 @@ Units & Measurements · Kinematics · Laws of Motion · Some Basic Concepts · A
 - [ ] Optional account sync (only if a backend is ever justified; local-first is a feature, not a gap)
 
 ## Phase 6 — Optimisation & QA (partial)
-- [x] Automated data tests (`node tests/validate-data.js` — 19 checks; see QA_REPORT.md)
+- [x] Automated data tests (`node tests/validate-data.js` — 20 checks; see QA_REPORT.md)
+- [x] Unverified-content warnings displayed to users (banner, lecture/chapter/question/syllabus warnings — regression-tested)
 - [x] SEO basics: unique titles/descriptions, semantic HTML, robots.txt, OG tags (hash routing noted as a limitation — see below)
 - [ ] Lighthouse audit on the deployed URL (Performance/Accessibility/Best Practices/SEO) and fixes
 - [ ] Mobile viewport + keyboard walkthrough on a real device/emulator; broken-link sweep of lecture URLs

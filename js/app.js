@@ -156,7 +156,7 @@
       "<p><strong>3. Attempt the chapter questions.</strong> Use the hint first; wrong answers are saved automatically to your mistake notebook for spaced revision.</p>" +
       "<p><strong>4. Revise with flashcards</strong> (formula → meaning) and re-attempt mistakes until they stick. Progress never leaves this browser — no account needed.</p></div>" +
       '<div class="callout"><strong>Coverage honesty</strong>' +
-      "The manifest currently has " + deep + " deep chapters and " + (MANIFEST.length - deep) + " foundation pages. Lecture links appear only where they were verified (2026-12-28); chapters still say “research pending” rather than showing invented links. No previous-year question is ever fabricated — every practice item here is original and labelled as such.</div>";
+      "The manifest currently has " + deep + " deep chapters and " + (MANIFEST.length - deep) + " foundation pages. <strong>Unverified displays are warned, not hidden:</strong> lecture cards list exactly which details (duration, language, date, channel) were <strong>not confirmed</strong> — those links were found by search on 2026-12-28 and not watched end-to-end, so confirm them on YouTube. Chapters carry a verification-status note (NTA 2026 syllabus, pending the 2027 bulletin). No previous-year question is ever fabricated — every practice item here is original and labelled as such.</div>";
     finishRender();
   }
 
@@ -184,7 +184,8 @@
     }).join("");
     return '<div class="card quiz-card" data-qid="' + q.id + '">' +
       '<div class="eyebrow">' + esc(bySlug[q.chapter] ? bySlug[q.chapter].title : q.chapter) + " · " + esc(q.topic) + " · " + esc(q.difficulty) + " · " + esc(q.type) + "</div>" +
-      '<p style="font-size:17.5px"><strong>Q.</strong> ' + esc(q.prompt) + "</p>" + opts +
+      '<p style="font-size:17.5px"><strong>Q.</strong> ' + esc(q.prompt) + "</p>" +
+      '<p class="kbd-hint"><span class="badge unverified">Original — not a verified PYQ</span> This is a JEE NOTES practice question with the site\'s own solution, not an official previous-year question.</p>' + opts +
       (withControls ? '<div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:8px"><button type="button" class="btn" data-hint-q="' + q.id + '">Show hint</button></div>' : "") +
       '<div class="feedback" data-feedback="' + q.id + '"></div></div>';
   }
@@ -241,12 +242,18 @@
     var lectures = LECTURES.filter(function (l) { return l.chapter === slug; });
     var lectureHTML;
     if (lectures.length) {
-      lectureHTML = "<h2>Recommended lectures (verified links)</h2>" + lectures.map(function (l) {
-        return '<div class="card"><p><strong><a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.title) + "</a></strong></p>" +
-          "<p class='kbd-hint'>" + esc(l.channel || "") + " · " + esc(l.language || "") + " · Level: " + esc(l.level || "—") + " · Duration: " + (l.durationMin ? l.durationMin + " min" : "— (see video page)") + "<br>Scope: " + esc(l.scope || "—") + "<br>" + esc(l.notes || "") + "<br>Link verified: " + esc(l.verified || "—") + "</p></div>";
+      lectureHTML = "<h2>Video lectures — links found by search, details unverified</h2>" + lectures.map(function (l) {
+        var missing = [];
+        if (!l.durationMin) missing.push("duration");
+        if (!l.published) missing.push("publish date");
+        if ((l.language || "").indexOf("confirm") >= 0) missing.push("language");
+        if (!l.channel || l.channel.indexOf("see video") >= 0) missing.push("channel");
+        var warn = '<div class="verify-warning" role="note"><strong>⚠ Unverified details: ' + esc(missing.length ? missing.join(", ") : "some details") + ' not confirmed.</strong> This link was found by web search on 2026-12-28 and was <strong>not watched end-to-end</strong> — please confirm duration, language, teacher and syllabus coverage on YouTube before relying on this recommendation.</div>';
+        return '<div class="card"><p><strong><a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.title) + '</a></strong> <span class="badge unverified">Unverified — check on YouTube</span></p>' + warn +
+          "<p class='kbd-hint'>" + esc(l.channel || "") + " · " + esc(l.language || "") + " · Level: " + esc(l.level || "—") + " · Duration: " + (l.durationMin ? l.durationMin + " min" : "— unverified (see video page)") + "<br>Scope: " + esc(l.scope || "—") + "<br>" + esc(l.notes || "") + "<br>Link found (search): " + esc(l.verified || "—") + "</p></div>";
       }).join("");
     } else {
-      lectureHTML = "<h2>Video lectures</h2><div class='card'><p>Lecture research for this chapter is pending. JEE NOTES only lists lectures whose links were actually verified, so this section stays empty rather than showing invented or outdated recommendations.</p></div>";
+      lectureHTML = "<h2>Video lectures</h2><div class='verify-warning' role='note'><strong>⚠ Not yet verified:</strong> no lecture for this chapter has been verified yet, so nothing is recommended here. JEE NOTES does not list invented or unchecked links.</div><div class='card'><p>Lecture research for this chapter is pending. Once a lecture is found by search and its details are recorded, it will appear above <em>with an unverified-details warning</em> until its duration, language and coverage are confirmed on the video page.</p></div>";
     }
 
     var qs = QUESTIONS.filter(function (q) { return q.chapter === slug; });
@@ -263,6 +270,7 @@
       '<div class="bar chapter-progress" role="progressbar" aria-valuenow="' + p.pct + '" aria-valuemin="0" aria-valuemax="100" aria-label="Chapter checklist progress"><i style="width:' + p.pct + '%"></i></div>' +
       '<p class="kbd-hint" style="margin:2px 0 8px">' + p.done + "/" + p.total + " subtopics checked in this chapter (" + p.pct + "%) — tick them off in the official-scope checklist below as you master each one.</p>" +
       (prereqs ? '<div class="chips">' + prereqs + "</div>" : "") +
+      '<div class="verify-warning" role="note"><strong>⚠ Verification status:</strong> this chapter\'s scope was checked against the official NTA JEE Main <strong>2026</strong> syllabus on 2026-12-28. The 2027 bulletin was not yet published then — if NTA changes this unit, treat this page as <strong>unverified until re-checked</strong> and cross-check against the official PDF on jeemain.nta.nic.in and your NCERT textbook.</div>' +
       body +
       "<h2>Official syllabus scope — your checklist</h2>" +
       '<div class="card"><p class="kbd-hint">Source: NTA JEE Main syllabus (Paper 1), official PDF via jeemain.nta.nic.in · last verified ' + esc(u.lastVerified || "—") + ". Tick a subtopic only when you can explain and apply it without looking.</p>" +
@@ -370,6 +378,7 @@
       '<div class="eyebrow">Master checklist</div><h1>Syllabus manifest</h1>' +
       '<p class="lede">This table <em>is</em> the project\'s definition of done: every official Paper 1 unit, its subtopics, prerequisites and publication status. Coverage is measured against this manifest — never against page counts.</p>' +
       '<div class="card"><p>Authority: <strong>NTA “Syllabus for JEE (Main) — 2026”, Paper 1</strong> (official PDF linked from <a href="https://jeemain.nta.nic.in/document/syllabus-2026/" target="_blank" rel="noopener">jeemain.nta.nic.in</a>), verified unit-by-unit on 2026-12-28. The 2027 bulletin had not been published at verification time; when NTA releases it, this manifest will be diffed against it and affected pages flagged. Deleted topics from the rationalised syllabus (e.g. Mathematical Reasoning, s-Block/Hydrogen as standalone units, States of Matter, Surface Chemistry, Polymers, Chemistry in Everyday Life) are deliberately excluded.</p>' +
+      '<div class="verify-warning" role="note"><strong>⚠ Unverified against 2027:</strong> this manifest reflects the NTA 2026 syllabus (verified 2026-12-28). Until the 2027 bulletin is published and diffed, treat syllabus-dependent claims — deletions, inclusions, chapter scope — as <strong>provisional</strong> and confirm on jeemain.nta.nic.in.</div>' +
       '<div style="overflow-x:auto"><table class="manifest"><thead><tr><th>Subject</th><th>Unit</th><th>Chapter</th><th>Subtopics</th><th>Your progress</th><th>Status</th></tr></thead><tbody>' + rows + "</tbody></table></div></div>";
     finishRender();
   }
@@ -517,6 +526,18 @@
     var on = document.body.classList.toggle("reading");
     this.setAttribute("aria-pressed", on ? "true" : "false");
     try { localStorage.setItem("jeeReading", on ? "1" : "0"); } catch (e) {}
+  });
+
+  /* unverified-content banner: dismissible for this browser session only */
+  try {
+    if (sessionStorage.getItem("jeeVerifyBannerDismissed") === "1") {
+      var b0 = document.getElementById("verifyBanner"); if (b0) b0.style.display = "none";
+    }
+  } catch (e) {}
+  var verifyClose = document.getElementById("verifyClose");
+  if (verifyClose) verifyClose.addEventListener("click", function () {
+    var b = document.getElementById("verifyBanner"); if (b) b.style.display = "none";
+    try { sessionStorage.setItem("jeeVerifyBannerDismissed", "1"); } catch (e) {}
   });
 
   renderSidebar();
