@@ -16,7 +16,7 @@
       "Chemistry": 20,
       "Mathematics": 14
     },
-    "deepChapters": 10
+    "deepChapters": 25
   },
   "statusLegend": {
     "deep": "Full textbook notes published in js/chapters.js",
@@ -124,7 +124,7 @@
       "ncert": [
         "Class 11 Ch.6 Work, Energy and Power"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -152,7 +152,7 @@
       "ncert": [
         "Class 11 Ch.7 System of Particles and Rotational Motion"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -179,7 +179,7 @@
       "ncert": [
         "Class 11 Ch.8 Gravitation"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -291,7 +291,7 @@
         "Class 11 Ch.14 Oscillations",
         "Class 11 Ch.15 Waves"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -676,7 +676,7 @@
       "ncert": [
         "Class 11 Ch.6 Thermodynamics"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -702,7 +702,7 @@
       "ncert": [
         "Class 12 Ch.1 Solutions"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -731,7 +731,7 @@
       "ncert": [
         "Class 11 Ch.7 Equilibrium"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -760,7 +760,7 @@
         "Class 11 Ch.8 Redox Reactions",
         "Class 12 Ch.2 Electrochemistry"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -785,7 +785,7 @@
       "ncert": [
         "Class 12 Ch.3 Chemical Kinetics"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -808,7 +808,7 @@
       "ncert": [
         "Class 11 Ch.3 Classification of Elements and Periodicity in Properties"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1161,7 +1161,7 @@
         "Class 12 Ch.3 Matrices",
         "Class 12 Ch.4 Determinants"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1184,7 +1184,7 @@
       "ncert": [
         "Class 11 Ch.6 Permutations and Combinations"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1231,7 +1231,7 @@
       "ncert": [
         "Class 11 Ch.9 Sequences and Series"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1285,7 +1285,7 @@
         "Class 12 Ch.7 Integrals",
         "Class 12 Ch.8 Application of Integrals"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1335,7 +1335,7 @@
         "Class 11 Ch.10 Straight Lines",
         "Class 11 Ch.11 Conic Sections"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],

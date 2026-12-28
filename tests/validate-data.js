@@ -2,7 +2,11 @@
 const assert = require("assert");
 const manifest = require("../js/syllabus-data.js");
 const chapters = require("../js/chapters.js");
+require("../js/chapters-part2.js");
+require("../js/chapters-part3.js");
+require("../js/chapters-part4.js");
 const questions = require("../js/questions.js");
+require("../js/questions-part2.js");
 const lectures = require("../js/lectures.js");
 
 let passed = 0;

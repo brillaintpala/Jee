@@ -26,3 +26,11 @@ All **19 checks passed**:
 - Real-device mobile + keyboard walkthrough; lecture-link live check sweep.
 - KaTeX rendering visual check per formula on a phone viewport (brace tests are a proxy, not a substitute).
 - Hash routing limits per-chapter SEO; static generation is the planned remedy (§13 of spec).
+
+## Milestone 2 — UI v2 + 15 more deep chapters (2026-12-28)
+
+- Data tests: **19/19 pass** — manifest now 25 deep units; 123 chapter formulas brace-checked; **75 original questions** validated (options/answer/hint/solution/why-others-fail/non-PYQ label all enforced); 4 lectures well-formed + stamped.
+- `node --check` clean on all `js/*.js` including new `chapters-part2/3/4.js`, `questions-part2.js`.
+- Figma: credentials validate; team-folder listing denied (Invalid scope) — UI v2 therefore built from `design/design-tokens.json` + `docs/FIGMA_UI_NOTES.md`; file-scoped Figma reads remain available once a file link is shared. No Figma content was copied.
+- Rejected lecture candidate: PW Matrices search surfaced Advanced-focused/PYQ-only material — not added (would mislabel Main coverage).
+- Still pending (unchanged): Lighthouse on deployed URL, real-device walkthrough, visual KaTeX check per formula, hash-routing SEO limitation (SSG planned).

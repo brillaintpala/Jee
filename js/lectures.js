@@ -32,6 +32,15 @@
       scope: "Moment of inertia, torque, static equilibrium with PYQs (per title/description in search result)",
       level: "Concept learning", verified: "2026-12-28 via web search result",
       notes: "Part 1 of a rotational-motion series; parts 2–3 cover angular momentum conservation and rolling."
+    },
+    {
+      chapter: "thermodynamics", title: "Thermodynamics (Physics) — OneShot Notes by Physics Wallah",
+      teacher: "— (see video page)", channel: "Physics Wallah",
+      language: "Hindi/Hinglish (typical for channel; confirm on video page)", durationMin: null,
+      published: "2020-09-30 (per search result)", url: "https://www.youtube.com/watch?v=yYkyM2sIqBc",
+      scope: "Physics thermodynamics one-shot/notes (per search-result title)",
+      level: "Revision", verified: "2026-12-28 via web search result",
+      notes: "Older (2020) video predating the rationalised syllabus — cross-check coverage against the current Thermodynamics + Kinetic Theory units in the manifest before relying on it; treat as revision support, not the sole source."
     }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

@@ -18,19 +18,21 @@ _Rules from the master prompt (§19–20): coverage is measured against `SYLLABU
 - [x] Mathematical rendering via KaTeX (CDN) with offline text fallback; brace-balance tests
 - [x] Search across chapter titles and subtopics
 
-## Phase 3 — Educational content (in progress: 10 / 54 deep)
+## Phase 3 — Educational content (in progress: 25 / 54 deep)
 Deep chapters published (full notes + formula sheet + misconceptions + summary):
-Units & Measurements · Kinematics · Laws of Motion · Some Basic Concepts · Atomic Structure · Chemical Bonding · Sets/Relations/Functions · Complex Numbers & Quadratics · Limits/Continuity/Differentiability · Trigonometry.
+Units & Measurements · Kinematics · Laws of Motion · Some Basic Concepts · Atomic Structure · Chemical Bonding · Sets/Relations/Functions · Complex Numbers & Quadratics · Limits/Continuity/Differentiability · Trigonometry · Work-Energy-Power · Rotational Motion · Gravitation · Oscillations & Waves · Chemical Thermodynamics · Solutions · Equilibrium · Redox & Electrochemistry · Chemical Kinetics · Periodicity · Matrices & Determinants · Permutations & Combinations · Sequence & Series · Integral Calculus · Coordinate Geometry.
 
-- [ ] Deep notes for the remaining 44 units (their foundation pages with official scope + checklist are live and labelled)
+- [ ] Deep notes for the remaining 29 units (their foundation pages with official scope + checklist are live and labelled)
+- [x] UI v2 design system from Figma-style tokens (`design/design-tokens.json`, `docs/FIGMA_UI_NOTES.md`, `css/styles.css` rewrite) — Figma file access pending a shared file link (connector denied team-folder listing, Invalid scope)
+- [ ] Recreate/verify tokens+components inside Figma once a file link is provided
 - [ ] Worked-example and graph coverage review per chapter against NCERT mapping
 - [ ] Research record per chapter in RESEARCH_LOG.md (§10 of spec)
 
 ## Phase 4 — Interactive learning (foundation done)
-- [x] Animations: projectile lab, SHM lab, Argand-plane lab, tangent explorer (`js/animations.js`) — sliders, play/pause/reset, live values, reduced-motion starts paused
-- [x] Original question bank: 30 questions (3 per deep chapter) with hints, solutions, wrong-route explanations
+- [x] Animations: projectile lab, SHM lab, Argand-plane lab, tangent explorer, integral-as-area lab (`js/animations.js`) — sliders, play/pause/reset, live values, reduced-motion starts paused
+- [x] Original question bank: 75 questions (3 per deep chapter) with hints, solutions, wrong-route explanations
 - [x] Question modes: chapter practice (in-page) + mixed/subject/chapter practice engine
-- [x] Verified lecture links (3) with “research pending” elsewhere — no fabricated links
+- [x] Verified lecture links (4: Kinematics ×2, Rotational ×1, Thermodynamics ×1 with 2020-age caveat) with “research pending” elsewhere — no fabricated links
 - [ ] Animations for remaining visual topics (fields, optics, thermo, bonding/MO, conics, integration-as-area…)
 - [ ] Lecture-based original notes/quizzes and flashcards from lectures (requires watching/recorded scope per lecture)
 - [ ] Genuine PYQs with verified answer keys (source-recorded per §4 of RESEARCH_LOG)

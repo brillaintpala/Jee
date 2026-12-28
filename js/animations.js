@@ -178,7 +178,39 @@
     loop(s, null);
   }
 
-  var REG = { projectile: projectile, shm: shm, argand: argand, tangent: tangent };
+  /* Integral as area: rectangles under y = x² from 0 to b approach b³/3. */
+  function area(box) {
+    var s = setup(box, "Integration as area — area under y = x² from 0 to b is b³/3",
+      slider(s, "ab", "Right endpoint b", 0.5, 2.5, 1.5, 0.1) + slider(s, "an", "Rectangles n", 4, 80, 24, 4),
+      "More rectangles → the staircase hugs the curve and the estimate tends to the exact integral.");
+    s.width = s.fit();
+    var bEl = bindVal(s, "ab"), nEl = bindVal(s, "an");
+    s.draw = function () {
+      var b = +bEl.value, n = Math.round(+nEl.value);
+      var W = s.width, ctx = s.ctx; ctx.clearRect(0, 0, W, 280);
+      var pad = 44, ox = pad, oy = 238, unit = Math.min((W - pad - 16) / 2.6, 150);
+      var yscale = unit / (2.6 * 2.6) * 2.2;
+      ctx.strokeStyle = "#94a3b8"; ctx.beginPath(); ctx.moveTo(ox, 12); ctx.lineTo(ox, oy); ctx.lineTo(W - 14, oy); ctx.stroke();
+      var dx = b / n, approx = 0;
+      for (var i = 0; i < n; i++) {
+        var x0 = i * dx, h = x0 * x0; approx += h * dx;
+        ctx.fillStyle = "rgba(37,99,235,.28)"; ctx.strokeStyle = "#2563eb";
+        ctx.fillRect(ox + x0 * unit, oy - h * yscale, dx * unit, h * yscale);
+        ctx.strokeRect(ox + x0 * unit, oy - h * yscale, dx * unit, h * yscale);
+      }
+      ctx.strokeStyle = "#dc2626"; ctx.lineWidth = 2; ctx.beginPath();
+      for (var px = 0; px <= 2.6 * unit; px += 3) { var x = px / unit, py = oy - x * x * yscale; px ? ctx.lineTo(ox + px, py) : ctx.moveTo(ox + px, py); }
+      ctx.stroke(); ctx.lineWidth = 1;
+      ctx.fillStyle = "#334155"; ctx.font = "12px system-ui";
+      ctx.fillText("y = x²", ox + 2.3 * unit, oy - 2.3 * 2.3 * yscale - 6);
+      ctx.fillText("b = " + b.toFixed(1), ox + b * unit - 12, oy + 16);
+      var exact = b * b * b / 3;
+      s.readout.textContent = "n = " + n + " rectangles (left endpoints): estimate = " + approx.toFixed(3) + ". Exact ∫₀^b x²dx = b³/3 = " + exact.toFixed(3) + " (error " + Math.abs(exact - approx).toFixed(3) + "). Slide n up and watch the error shrink — that limit IS the integral.";
+    };
+    loop(s, null);
+  }
+
+  var REG = { projectile: projectile, shm: shm, argand: argand, tangent: tangent, area: area };
   g.JEE_ANIMATIONS = REG;
   g.JEE_INIT_ANIMS = function (root) {
     (root || document).querySelectorAll("[data-anim]").forEach(function (box) {

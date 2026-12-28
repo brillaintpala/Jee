@@ -2,13 +2,13 @@
 
 A JEE Main (Paper 1) learning platform for Physics, Chemistry and Mathematics — textbook-style notes with derivations, interactive animations, original practice questions, verified video lectures, and offline progress tracking. Built around a machine-readable syllabus manifest mapped unit-by-unit to the **official NTA syllabus**.
 
-> **Status (2026-12-28):** foundation milestone. The full official scope (54 units, 312 subtopics) is published as checkable foundation pages; **10 deep chapters** have complete notes + formula sheets + misconceptions + original practice. Coverage is always shown honestly in-app. See `CONTENT_AUDIT.md` and `TASK_LEDGER.md`.
+> **Status (2026-12-28):** foundation milestone. The full official scope (54 units, 312 subtopics) is published as checkable foundation pages; **25 deep chapters** have complete notes + formula sheets + misconceptions + original practice. Coverage is always shown honestly in-app. See `CONTENT_AUDIT.md` and `TASK_LEDGER.md`.
 
 ## What's inside
 
 - **Syllabus manifest** — `SYLLABUS_MANIFEST.json` (generated from `js/syllabus-data.js`): every NTA Paper 1 unit with subtopics, prerequisites, NCERT mapping, sources and verification dates. This file is the project's definition of "done".
 - **Deep chapters** — `js/chapters.js`: concept-first notes with derivations, worked examples, graphs interpreted in words, common misconceptions and revision summaries.
-- **Animations** — `js/animations.js`: canvas labs (projectile, SHM, Argand plane, tangent explorer) with sliders, play/pause/reset and live values. Reduced-motion safe.
+- **Animations** — `js/animations.js`: canvas labs (projectile, SHM, Argand plane, tangent explorer, integral-as-area) with sliders, play/pause/reset and live values. Reduced-motion safe.
 - **Practice** — `js/questions.js`: original questions only (never labelled PYQs), each with hint, full solution and an explanation of why tempting wrong routes fail. Wrong answers auto-save to a mistake notebook.
 - **Lectures** — `js/lectures.js`: only search-verified YouTube links, with unknown metadata shown as "—". Chapters without verified lectures say so.
 - **Personalisation** — subtopic checklists, bookmarks, personal notes, formula flashcards, mistake notebook. Everything persists in `localStorage` on the device; no account, no tracking.
@@ -51,6 +51,6 @@ node tests/validate-data.js       # 19 integrity checks (manifest, chapters, que
 
 ## Project records
 
-`MASTER_SPEC.md` (the full specification) · `RESEARCH_LOG.md` (sources & licensing) · `TASK_LEDGER.md` (roadmap) · `CONTENT_AUDIT.md` (coverage) · `QA_REPORT.md` (test results) · `docs/source-inventory-summary.md` (source-repo audit).
+`design/design-tokens.json` + `docs/FIGMA_UI_NOTES.md` (UI v2 design tokens/components — Figma hand-off) · `MASTER_SPEC.md` (the full specification) · `RESEARCH_LOG.md` (sources & licensing) · `TASK_LEDGER.md` (roadmap) · `CONTENT_AUDIT.md` (coverage) · `QA_REPORT.md` (test results) · `docs/source-inventory-summary.md` (source-repo audit).
 
 JEE NOTES is an independent study resource and is not affiliated with NTA, NCERT or any coaching institute.

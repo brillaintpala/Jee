@@ -59,3 +59,13 @@ The master prompt (§16) lists 25 reference resources. Design principles from §
 - Lecture metadata completion (durations, publish dates, language confirmation on the video pages).
 - PYQ ingestion with verified answer keys.
 - Lighthouse run on the deployed URL (targets are goals, not claims — see QA_REPORT).
+
+## 7. UI design research — Figma (2026-12-28)
+
+- Figma connector: credentials validate, but `get_team_projects` was denied for the linked team (“Invalid scope”); per connector guidance the call was not retried. No Figma file was read or modified this milestone.
+- UI v2 was therefore produced from a documented design-token system (`design/design-tokens.json`, `docs/FIGMA_UI_NOTES.md`): warm-paper surfaces, serif display type (system stack), subject colour-coding, amber formula panels, visible-but-ungamified progress. This is original design work in the spirit of mature learning products — no brand, layout or asset was copied from Figma or elsewhere.
+- To continue in Figma itself: share a `figma.com/design/<key>/…` link; file-scoped reads (structure, styles, components, comments) can then be applied exactly.
+
+## 8. Lecture additions (milestone 2)
+
+- Thermodynamics (Physics), Physics Wallah one-shot notes video `yYkyM2sIqBc` (search-dated 2020-09-30) added **with an explicit age/scope caveat** in `js/lectures.js`. A PW Matrices candidate was rejected: results were Advanced-targeted PYQ sessions or aggregation pages without a verifiable Main-syllabus watch link.

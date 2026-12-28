@@ -439,6 +439,16 @@
      "Inverse trigonometric functions and their properties (principal values)"],
     ["sets-relations-functions"], ["Class 11 Ch.3 Trigonometric Functions"], "deep");
 
+  /* Batch 2 deep chapters (2026-12-28): notes in chapters-part2/3/4.js */
+  ["work-energy-power", "rotational-motion", "gravitation", "oscillations-waves",
+   "chemical-thermodynamics", "solutions", "equilibrium", "redox-electrochemistry",
+   "chemical-kinetics", "periodicity",
+   "matrices-determinants", "permutations-combinations", "sequence-series",
+   "integral-calculus", "coordinate-geometry"].forEach(function (s) {
+    var u = M.find(function (x) { return x.slug === s; });
+    if (u) u.status = "deep";
+  });
+
   g.JEE_MANIFEST = M;
 })(typeof window !== "undefined" ? window : globalThis);
 if (typeof module !== "undefined" && module.exports) module.exports = (typeof window !== "undefined" ? window.JEE_MANIFEST : globalThis.JEE_MANIFEST);

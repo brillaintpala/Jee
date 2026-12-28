@@ -1,45 +1,38 @@
 # CONTENT_AUDIT.md — coverage measured against SYLLABUS_MANIFEST.json
 
-_Last verified: 2026-12-28 · Authority: NTA JEE Main 2026 syllabus, Paper 1 (official PDF)._
+_Last verified: 2026-12-28 (milestone 2) · Authority: NTA JEE Main 2026 syllabus, Paper 1 (official PDF)._
 _Status key: **deep** = full notes + formula sheet + misconceptions + summary published · **foundation** = official scope/prerequisites/NCERT map/checklist live, deep notes pending (does NOT count as complete)._
 
 ## Summary
 
-| Subject | Units | Deep | Foundation | Subtopics |
-|---|---|---|---|---|
-| Physics | 20 | 3 | 17 | — |
-| Chemistry | 20 | 3 | 17 | — |
-| Mathematics | 14 | 4 | 10 | — |
-| **Total** | **54** | **10** | **44** | **312** |
+| Subject | Units | Deep | Foundation |
+|---|---|---|---|
+| Physics | 20 | 7 | 13 |
+| Chemistry | 20 | 9 | 11 |
+| Mathematics | 14 | 9 | 5 |
+| **Total** | **54** | **25** | **29** |
 
-## Deep chapters (published, auditable in `js/chapters.js`)
+312 subtopics total in the manifest.
 
-| Slug | Chapter | Subtopics covered by checklist |
-|---|---|---|
-| units-measurements | Units and Measurements | 7 |
-| kinematics | Kinematics | 7 |
-| laws-of-motion | Laws of Motion | 7 |
-| some-basic-concepts | Some Basic Concepts in Chemistry | 6 |
-| atomic-structure | Atomic Structure | 9 |
-| chemical-bonding | Chemical Bonding and Molecular Structure | 8 |
-| sets-relations-functions | Sets, Relations and Functions | 5 |
-| complex-numbers-quadratics | Complex Numbers and Quadratic Equations | 5 |
-| limits-continuity-differentiability | Limit, Continuity and Differentiability | 5 |
-| trigonometry | Trigonometry | 2 |
+## Deep chapters (25 published, auditable in `js/chapters*.js`)
 
-## Foundation pages (official scope live; deep notes pending)
+**Batch 1:** units-measurements · kinematics · laws-of-motion · some-basic-concepts · atomic-structure · chemical-bonding · sets-relations-functions · complex-numbers-quadratics · limits-continuity-differentiability · trigonometry
 
-**Physics (17):** work-energy-power · rotational-motion · gravitation · properties-of-solids-liquids · thermodynamics · kinetic-theory-of-gases · oscillations-waves · electrostatics · current-electricity · magnetic-effects · electromagnetic-induction-ac · electromagnetic-waves · optics · dual-nature · atoms-nuclei · electronic-devices · experimental-skills
+**Batch 2 (2026-12-28):** work-energy-power · rotational-motion · gravitation · oscillations-waves · chemical-thermodynamics · solutions · equilibrium · redox-electrochemistry · chemical-kinetics · periodicity · matrices-determinants · permutations-combinations · sequence-series · integral-calculus · coordinate-geometry
 
-**Chemistry (17):** chemical-thermodynamics · solutions · equilibrium · redox-electrochemistry · chemical-kinetics · periodicity · p-block · d-f-block · coordination-compounds · purification-characterisation · organic-basics-goc · hydrocarbons · haloalkanes-haloarenes · organic-oxygen · organic-nitrogen · biomolecules · practical-chemistry
+## Foundation pages (29 — official scope live; deep notes pending)
 
-**Mathematics (10):** matrices-determinants · permutations-combinations · binomial-theorem · sequence-series · integral-calculus · differential-equations · coordinate-geometry · three-dimensional-geometry · vector-algebra · statistics-probability
+**Physics (13):** properties-of-solids-liquids · thermodynamics · kinetic-theory-of-gases · electrostatics · current-electricity · magnetic-effects · electromagnetic-induction-ac · electromagnetic-waves · optics · dual-nature · atoms-nuclei · electronic-devices · experimental-skills
+
+**Chemistry (11):** p-block · d-f-block · coordination-compounds · purification-characterisation · organic-basics-goc · hydrocarbons · haloalkanes-haloarenes · organic-oxygen · organic-nitrogen · biomolecules · practical-chemistry
+
+**Mathematics (5):** binomial-theorem · differential-equations · three-dimensional-geometry · vector-algebra · statistics-probability
 
 ## Supporting assets (honest counts)
 
-- Animations published: **4** (projectile, SHM, Argand plane, tangent explorer) — mapped to kinematics, oscillations-waves, complex-numbers-quadratics, limits-continuity-differentiability.
-- Original practice questions: **30** (3 per deep chapter) — none labelled PYQ.
-- Verified lecture links: **3** (Kinematics ×2, Rotational Motion ×1) — all other chapters: research pending.
+- Animations published: **5** (projectile, SHM, Argand plane, tangent explorer, integral-as-area).
+- Original practice questions: **75** (3 per deep chapter) — none labelled PYQ.
+- Verified lecture links: **4** (Kinematics ×2, Rotational Motion ×1, Thermodynamics ×1 with age caveat) — all other chapters: research pending.
 
 ## Quality gate for marking a chapter “deep”
 

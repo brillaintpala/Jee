@@ -13,11 +13,12 @@
   MANIFEST.forEach(function (u) { bySlug[u.slug] = u; });
   var ANIM_FOR = {
     "kinematics": "projectile", "oscillations-waves": "shm",
-    "complex-numbers-quadratics": "argand", "limits-continuity-differentiability": "tangent"
+    "complex-numbers-quadratics": "argand", "limits-continuity-differentiability": "tangent",
+    "integral-calculus": "area"
   };
   var ANIM_LABEL = {
     projectile: "Projectile motion lab", shm: "SHM lab",
-    argand: "Argand plane lab", tangent: "Tangent explorer"
+    argand: "Argand plane lab", tangent: "Tangent explorer", area: "Integral-as-area lab"
   };
 
   /* ---------- persistent personal state ---------- */
@@ -75,15 +76,25 @@
     MANIFEST.forEach(function (u) { counts[u.subject] = (counts[u.subject] || 0) + 1; });
     var html = "<h3>Subjects</h3>";
     ["Physics", "Chemistry", "Mathematics"].forEach(function (s) {
+      var d = 0, t = 0;
+      MANIFEST.filter(function (u) { return u.subject === s; }).forEach(function (u) { var pp = progressOf(u.slug); d += pp.done; t += pp.total; });
+      var pct = t ? Math.round(100 * d / t) : 0;
       html += '<a href="#subject/' + encodeURIComponent(s) + '" data-nav="subject/' + s + '">' +
         '<span class="subject-dot" style="background:' + subjectColor(s) + '"></span>' + s +
-        ' <span class="badge">' + counts[s] + " units</span></a>";
+        ' <span class="badge">' + counts[s] + " units</span></a>" +
+        '<div class="side-mini"><div class="bar"><i style="width:' + pct + '%"></i></div><span>' + d + "/" + t + " subtopics · " + pct + "%</span></div>";
     });
     html += "<h3 style='margin-top:14px'>Study tools</h3>" +
       '<a href="#practice" data-nav="practice">Practice questions</a>' +
       '<a href="#revise" data-nav="revise">Formula flashcards &amp; mistakes</a>' +
       '<a href="#syllabus" data-nav="syllabus">Full syllabus manifest</a>' +
       '<a href="sprint.html">30-Day Sprint (legacy tracker)</a>';
+    var tpSide = totalProgress();
+    var deepSide = MANIFEST.filter(function (u) { return u.status === "deep"; }).length;
+    html += '<div class="coverage-card"><strong>Coverage against NTA manifest</strong>' +
+      deepSide + "/" + MANIFEST.length + " deep chapters · " + tpSide.done + "/" + tpSide.total + " subtopics checked (" + tpSide.pct + "%)" +
+      '<div class="bar"><i style="width:' + tpSide.pct + '%"></i></div>' +
+      '<a href="#syllabus" data-nav="syllabus" style="display:inline;padding:0;color:var(--accent-ink);font-weight:700">Open manifest →</a></div>';
     if (state.bookmarks.length) {
       html += "<h3 style='margin-top:14px'>Bookmarks</h3>";
       state.bookmarks.forEach(function (slug) {
@@ -111,6 +122,7 @@
       var pct = t ? Math.round(100 * d / t) : 0;
       var deepN = units.filter(function (u) { return u.status === "deep"; }).length;
       return '<a class="subject-card" href="#subject/' + encodeURIComponent(s) + '">' +
+        '<span class="subject-tile" style="background:' + subjectColor(s) + '" aria-hidden="true">' + s.charAt(0) + "</span>" +
         '<div class="eyebrow" style="color:' + subjectColor(s) + '">' + s + "</div>" +
         "<h3 style='margin-top:4px'>" + units.length + " syllabus units · " + deepN + " deep chapters</h3>" +
         '<div class="bar"><i style="width:' + pct + '%"></i></div>' +
@@ -126,7 +138,7 @@
     }
 
     $("#main").innerHTML =
-      '<div class="eyebrow">JEE Main 2027 · Paper 1 · built against the official NTA syllabus</div>' +
+      '<section class="hero"><div class="eyebrow">JEE Main 2027 · Paper 1 · built against the official NTA syllabus</div>' +
       "<h1>Learn it from the fundamentals,<br>then prove it under pressure.</h1>" +
       '<p class="lede">Every chapter here maps to a unit of the official NTA syllabus manifest. Deep chapters carry full textbook notes — derivations, graphs, worked examples, common traps — interactive animations where seeing helps, verified video lectures, and original practice with hints and complete solutions. Foundation pages publish the honest official scope and a study checklist while their deep notes are being written; nothing unfinished is dressed up as finished.</p>' +
       '<div class="stats">' +
@@ -134,7 +146,7 @@
       '<div class="stat"><b>' + deep + '</b><span>deep-note chapters published of ' + MANIFEST.length + '</span></div>' +
       '<div class="stat"><b>' + tp.done + "/" + tp.total + " (" + tp.pct + '%)</b><span>subtopics you have checked off</span></div>' +
       '<div class="stat"><b>' + solvedCount + '</b><span>practice questions answered correctly · ' + state.mistakes.length + " in mistake notebook</span></div>" +
-      "</div>" +
+      "</div></section>" +
       '<div class="subject-grid">' + subjCards + "</div>" +
       recent +
       "<h2>How to use JEE NOTES</h2>" +
@@ -247,6 +259,8 @@
       '<div class="chips">' + statusBadge(u) +
       '<span class="badge">' + p.done + "/" + p.total + " subtopics checked</span>" +
       '<button type="button" class="btn small" id="bookmarkBtn" data-action="bookmark" data-slug="' + slug + '">' + (bookmarked ? "★ Bookmarked" : "☆ Bookmark") + "</button></div>" +
+      '<div class="bar chapter-progress" role="progressbar" aria-valuenow="' + p.pct + '" aria-valuemin="0" aria-valuemax="100" aria-label="Chapter checklist progress"><i style="width:' + p.pct + '%"></i></div>' +
+      '<p class="kbd-hint" style="margin:2px 0 8px">' + p.done + "/" + p.total + " subtopics checked in this chapter (" + p.pct + "%) — tick them off in the official-scope checklist below as you master each one.</p>" +
       (prereqs ? '<div class="chips">' + prereqs + "</div>" : "") +
       body +
       "<h2>Official syllabus scope — your checklist</h2>" +
