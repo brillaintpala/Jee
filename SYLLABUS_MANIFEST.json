@@ -1,0 +1,1441 @@
+{
+  "exam": "JEE (Main) — Paper 1 (B.E./B.Tech.): Physics, Chemistry, Mathematics",
+  "targetYear": 2027,
+  "source": {
+    "title": "Syllabus for JEE (Main) - 2026 (Paper 1)",
+    "officialPage": "https://jeemain.nta.nic.in/document/syllabus-2026/",
+    "pdf": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/10/202510311323551056.pdf",
+    "verifiedOn": "2026-12-28",
+    "note": "Latest official bulletin available at verification time. When the 2027 bulletin is released, diff it against this file and flag affected units before changing coverage claims."
+  },
+  "counts": {
+    "units": 54,
+    "subtopics": 312,
+    "bySubject": {
+      "Physics": 20,
+      "Chemistry": 20,
+      "Mathematics": 14
+    },
+    "deepChapters": 54
+  },
+  "statusLegend": {
+    "deep": "Full textbook notes published in js/chapters.js",
+    "foundation": "Official scope, prerequisites, NCERT mapping and checklist published; deep notes pending. NOT counted as complete."
+  },
+  "units": [
+    {
+      "slug": "units-measurements",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 1,
+      "title": "Units and Measurements",
+      "subtopics": [
+        "SI system, fundamental and derived units",
+        "System of units (MKS/CGS/FPS) and unit conversion",
+        "Least count and significant figures, rounding rules",
+        "Errors: systematic, random, absolute, relative and percentage",
+        "Propagation of errors in sums, products, powers and exponentials",
+        "Dimensions of physical quantities and dimensional homogeneity",
+        "Applications and limitations of dimensional analysis"
+      ],
+      "prerequisites": [],
+      "ncert": [
+        "Class 11 Ch.1 Units and Measurement"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "kinematics",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 2,
+      "title": "Kinematics",
+      "subtopics": [
+        "Frame of reference, position vector, displacement vs distance",
+        "Speed, velocity, acceleration — average and instantaneous",
+        "Uniformly accelerated motion equations and graphs (x–t, v–t, a–t)",
+        "Motion under gravity, free fall, reaction time problems",
+        "Relative velocity in one and two dimensions (rain–man, boat–river)",
+        "Projectile motion: trajectory equation, range, maximum height, time of flight",
+        "Uniform circular motion: centripetal acceleration, angular velocity"
+      ],
+      "prerequisites": [
+        "units-measurements"
+      ],
+      "ncert": [
+        "Class 11 Ch.2 Motion in a Straight Line",
+        "Class 11 Ch.4 Motion in a Plane"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "laws-of-motion",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 3,
+      "title": "Laws of Motion",
+      "subtopics": [
+        "Newton's first law, inertia and frames of reference",
+        "Newton's second law $\\vec{F}=d\\vec{p}/dt$, momentum and impulse",
+        "Newton's third law and action–reaction pairs",
+        "Conservation of linear momentum and its applications (recoil, explosions)",
+        "Equilibrium of concurrent forces, free-body diagrams, Lami's theorem idea",
+        "Static and kinetic friction, laws of friction, angle of friction",
+        "Dynamics of uniform circular motion: banking of roads, vehicle on level/banked road, vertical circular motion intuition"
+      ],
+      "prerequisites": [
+        "kinematics"
+      ],
+      "ncert": [
+        "Class 11 Ch.5 Laws of Motion"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "work-energy-power",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 4,
+      "title": "Work, Energy and Power",
+      "subtopics": [
+        "Work by constant and variable force $W=\\int \\vec{F}\\cdot d\\vec{r}$",
+        "Kinetic energy and work–energy theorem",
+        "Potential energy: gravity and spring $U=\\frac{1}{2}kx^2$",
+        "Conservative vs non-conservative forces, conservation of mechanical energy",
+        "Power: instantaneous and average",
+        "Motion in a vertical circle",
+        "Elastic and inelastic collisions in one and two dimensions"
+      ],
+      "prerequisites": [
+        "laws-of-motion"
+      ],
+      "ncert": [
+        "Class 11 Ch.6 Work, Energy and Power"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "rotational-motion",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 5,
+      "title": "Rotational Motion",
+      "subtopics": [
+        "Centre of mass of two-particle system and rigid body",
+        "Torque $\\vec{\\tau}=\\vec{r}\\times\\vec{F}$, angular momentum $\\vec{L}=\\vec{r}\\times\\vec{p}$",
+        "Moment of inertia, radius of gyration, parallel and perpendicular axis theorems",
+        "Moments of inertia of standard bodies (ring, disc, rod, sphere)",
+        "Rotational kinematics and equations of motion, $\\tau_{net}=I\\alpha$",
+        "Conservation of angular momentum and applications",
+        "Equilibrium of rigid bodies, comparison of linear and rotational motion"
+      ],
+      "prerequisites": [
+        "laws-of-motion",
+        "work-energy-power"
+      ],
+      "ncert": [
+        "Class 11 Ch.7 System of Particles and Rotational Motion"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "gravitation",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 6,
+      "title": "Gravitation",
+      "subtopics": [
+        "Universal law of gravitation $F=Gm_1m_2/r^2$",
+        "Acceleration due to gravity and variation with altitude and depth",
+        "Kepler's laws of planetary motion",
+        "Gravitational potential energy and potential",
+        "Escape velocity",
+        "Satellites: orbital velocity, time period, energy",
+        "Geostationary satellites (qualitative)"
+      ],
+      "prerequisites": [
+        "laws-of-motion"
+      ],
+      "ncert": [
+        "Class 11 Ch.8 Gravitation"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "properties-of-solids-liquids",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 7,
+      "title": "Properties of Solids and Liquids",
+      "subtopics": [
+        "Elasticity: stress–strain, Hooke's law, Young's modulus, bulk and rigidity moduli",
+        "Pressure in fluids, Pascal's law and applications",
+        "Viscosity, Stokes' law, terminal velocity, streamline/turbulent flow, Reynold number idea",
+        "Bernoulli's principle and applications (aerofoil, venturimeter idea)",
+        "Surface tension and surface energy, angle of contact, excess pressure in drops and bubbles",
+        "Capillary rise and its applications",
+        "Heat and temperature, thermal expansion, calorimetry, latent heat",
+        "Heat transfer: conduction, convection, radiation (Stefan–Boltzmann/Wien qualitative)"
+      ],
+      "prerequisites": [
+        "laws-of-motion",
+        "work-energy-power"
+      ],
+      "ncert": [
+        "Class 11 Ch.9 Mechanical Properties of Solids",
+        "Class 11 Ch.10 Mechanical Properties of Fluids",
+        "Class 11 Ch.11 Thermal Properties of Matter"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "thermodynamics",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 8,
+      "title": "Thermodynamics",
+      "subtopics": [
+        "Thermal equilibrium, zeroth law, concept of temperature",
+        "Heat, work and internal energy as path functions",
+        "First law $\\Delta Q=\\Delta U+\\Delta W$ and sign conventions",
+        "Isothermal and adiabatic processes, work done, $P$–$V$ diagrams",
+        "Second law: reversible and irreversible processes (conceptual)"
+      ],
+      "prerequisites": [
+        "kinetic-theory-of-gases"
+      ],
+      "ncert": [
+        "Class 11 Ch.12 Thermodynamics"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "kinetic-theory-of-gases",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 9,
+      "title": "Kinetic Theory of Gases",
+      "subtopics": [
+        "Equation of state of a perfect gas $PV=nRT$",
+        "Kinetic theory assumptions, pressure from molecular motion",
+        "Kinetic interpretation of temperature, RMS speed",
+        "Degrees of freedom, law of equipartition of energy",
+        "Specific heat capacities $C_P$, $C_V$ and Mayer's relation",
+        "Mean free path, Avogadro's number (conceptual)"
+      ],
+      "prerequisites": [
+        "units-measurements"
+      ],
+      "ncert": [
+        "Class 11 Ch.13 Kinetic Theory"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "oscillations-waves",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 10,
+      "title": "Oscillations and Waves",
+      "subtopics": [
+        "Periodic motion, time period, frequency, phase",
+        "SHM equation $x=A\\sin(\\omega t+\\phi)$, velocity and acceleration in SHM",
+        "Spring oscillations, force constant, energy in SHM",
+        "Simple pendulum: derivation of time period $T=2\\pi\\sqrt{l/g}$",
+        "Wave motion: transverse/longitudinal, speed $v=f\\lambda$, displacement relation",
+        "Superposition of waves, reflection of waves",
+        "Standing waves in strings and organ pipes, harmonics",
+        "Beats and beat frequency"
+      ],
+      "prerequisites": [
+        "kinematics",
+        "work-energy-power"
+      ],
+      "ncert": [
+        "Class 11 Ch.14 Oscillations",
+        "Class 11 Ch.15 Waves"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "electrostatics",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 11,
+      "title": "Electrostatics",
+      "subtopics": [
+        "Charge, conservation and quantisation of charge, Coulomb's law",
+        "Superposition principle and continuous charge distributions",
+        "Electric field of a point charge, field lines",
+        "Electric dipole: field on axis/equator, torque in uniform field",
+        "Electric flux and Gauss's law; applications: infinite wire, infinite sheet, spherical shell",
+        "Electric potential, potential difference, equipotential surfaces",
+        "Potential energy of charge systems and dipole in a field",
+        "Conductors, insulators, dielectrics and polarisation",
+        "Capacitors: parallel plate with/without dielectric, series and parallel combinations, energy stored"
+      ],
+      "prerequisites": [
+        "laws-of-motion"
+      ],
+      "ncert": [
+        "Class 12 Ch.1 Electric Charges and Fields",
+        "Class 12 Ch.2 Electrostatic Potential and Capacitance"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "current-electricity",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 12,
+      "title": "Current Electricity",
+      "subtopics": [
+        "Drift velocity, mobility and current $I=neAv_d$",
+        "Ohm's law, resistance, resistivity and conductivity",
+        "$I$–$V$ characteristics of ohmic and non-ohmic conductors",
+        "Electrical energy and power, heating effect",
+        "Series/parallel resistor combinations, temperature dependence (qualitative)",
+        "EMF, internal resistance, terminal voltage; cells in series and parallel",
+        "Kirchhoff's laws and applications, Wheatstone bridge, metre bridge"
+      ],
+      "prerequisites": [
+        "electrostatics"
+      ],
+      "ncert": [
+        "Class 12 Ch.3 Current Electricity"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "magnetic-effects",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 13,
+      "title": "Magnetic Effects of Current and Magnetism",
+      "subtopics": [
+        "Biot–Savart law; field of a circular loop",
+        "Ampère's circuital law: long straight wire, solenoid",
+        "Force on moving charge and on current-carrying conductor; force between parallel conductors, definition of ampere",
+        "Torque on current loop, moving-coil galvanometer, conversion to ammeter/voltmeter",
+        "Current loop as magnetic dipole; bar magnet as solenoid, field on axis/perpendicular bisector",
+        "Magnetic materials: para/dia/ferromagnetic substances, effect of temperature"
+      ],
+      "prerequisites": [
+        "current-electricity",
+        "electrostatics"
+      ],
+      "ncert": [
+        "Class 12 Ch.4 Moving Charges and Magnetism",
+        "Class 12 Ch.5 Magnetism and Matter"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "electromagnetic-induction-ac",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 14,
+      "title": "Electromagnetic Induction and Alternating Currents",
+      "subtopics": [
+        "Faraday's laws of electromagnetic induction, motional EMF",
+        "Lenz's law and energy conservation",
+        "Eddy currents, self and mutual inductance",
+        "AC: peak and RMS values",
+        "Reactance, impedance, LCR series circuit, resonance",
+        "Power in AC circuits, wattless current, power factor",
+        "AC generator and transformer (working principle)"
+      ],
+      "prerequisites": [
+        "magnetic-effects"
+      ],
+      "ncert": [
+        "Class 12 Ch.6 Electromagnetic Induction",
+        "Class 12 Ch.7 Alternating Current"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "electromagnetic-waves",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 15,
+      "title": "Electromagnetic Waves",
+      "subtopics": [
+        "Displacement current (Maxwell's addition)",
+        "EM waves: production, transverse nature, $c=1/\\sqrt{\\mu_0\\varepsilon_0}$",
+        "Electromagnetic spectrum: radio to gamma — order, sources, applications"
+      ],
+      "prerequisites": [
+        "electromagnetic-induction-ac"
+      ],
+      "ncert": [
+        "Class 12 Ch.8 Electromagnetic Waves"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "optics",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 16,
+      "title": "Optics",
+      "subtopics": [
+        "Reflection at spherical mirrors, mirror formula, magnification",
+        "Refraction at plane/spherical surfaces, apparent depth",
+        "Thin lens formula, lensmaker's formula, power of a lens, lenses in contact",
+        "Total internal reflection and applications (optical fibre, prism)",
+        "Refraction through a prism, prism formula",
+        "Microscope and astronomical telescope: magnifying powers",
+        "Huygens' principle, wavefront, reflection/refraction from Huygens construction",
+        "Young's double slit: fringe width $\\beta=\\lambda D/d$, coherent sources",
+        "Single-slit diffraction and width of central maximum",
+        "Polarisation: plane polarised light, Brewster's law, Polaroid uses"
+      ],
+      "prerequisites": [
+        "oscillations-waves"
+      ],
+      "ncert": [
+        "Class 12 Ch.9 Ray Optics and Optical Instruments",
+        "Class 12 Ch.10 Wave Optics"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "dual-nature",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 17,
+      "title": "Dual Nature of Matter and Radiation",
+      "subtopics": [
+        "Photoelectric effect: Hertz and Lenard observations, laws",
+        "Einstein's photoelectric equation $K_{max}=h\\nu-\\phi_0$",
+        "Particle nature of light (photon) and its evidence",
+        "Matter waves and de Broglie relation $\\lambda=h/p$"
+      ],
+      "prerequisites": [
+        "oscillations-waves"
+      ],
+      "ncert": [
+        "Class 12 Ch.11 Dual Nature of Radiation and Matter"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "atoms-nuclei",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 18,
+      "title": "Atoms and Nuclei",
+      "subtopics": [
+        "Alpha-particle scattering (Rutherford), nuclear model of atom",
+        "Bohr model: postulates, stationary orbits, energy levels",
+        "Hydrogen spectrum and Rydberg relation (conceptual)",
+        "Composition and size of nucleus, atomic masses",
+        "Mass–energy relation $E=mc^2$, mass defect, binding energy per nucleon curve",
+        "Nuclear fission and fusion (conceptual + energy estimates)"
+      ],
+      "prerequisites": [
+        "dual-nature"
+      ],
+      "ncert": [
+        "Class 12 Ch.12 Atoms",
+        "Class 12 Ch.13 Nuclei"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "electronic-devices",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 19,
+      "title": "Electronic Devices",
+      "subtopics": [
+        "Semiconductors: intrinsic/extrinsic, p- and n-type (qualitative)",
+        "pn junction diode: forward/reverse bias $I$–$V$, diode as rectifier",
+        "LED, photodiode, solar cell characteristics",
+        "Zener diode and its use as voltage regulator",
+        "Logic gates: OR, AND, NOT, NAND, NOR — symbols and truth tables"
+      ],
+      "prerequisites": [
+        "current-electricity"
+      ],
+      "ncert": [
+        "Class 12 Ch.14 Semiconductor Electronics"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "experimental-skills",
+      "subject": "Physics",
+      "branch": null,
+      "unit": 20,
+      "title": "Experimental Skills",
+      "subtopics": [
+        "Vernier callipers: internal/external diameter and depth",
+        "Screw gauge: thickness/diameter of sheet/wire",
+        "Simple pendulum: energy dissipation graph (amplitude² vs time)",
+        "Metre scale: mass by principle of moments",
+        "Young's modulus by extension of wire",
+        "Surface tension by capillary rise; effect of detergents",
+        "Viscosity by terminal velocity (Stokes)",
+        "Speed of sound by resonance tube",
+        "Specific heat by method of mixtures (solid and liquid)",
+        "Resistivity by metre bridge; resistance by Ohm's law",
+        "Galvanometer resistance and figure of merit by half-deflection",
+        "Focal length: convex/concave mirror; convex lens by parallax method",
+        "Prism: deviation vs incidence plot; refractive index of glass slab by travelling microscope",
+        "pn junction diode curves; Zener reverse breakdown voltage",
+        "Identification of diode, LED, resistor, capacitor from a mixed collection"
+      ],
+      "prerequisites": [
+        "units-measurements"
+      ],
+      "ncert": [
+        "NCERT laboratory activities mapped unit-wise in the official syllabus list"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "some-basic-concepts",
+      "subject": "Chemistry",
+      "branch": "Physical Chemistry",
+      "unit": 1,
+      "title": "Some Basic Concepts in Chemistry",
+      "subtopics": [
+        "Matter, Dalton's atomic theory, atom/molecule/element/compound",
+        "Laws of chemical combination (conservation of mass, definite proportions, multiple proportions, Gay-Lussac, Avogadro)",
+        "Atomic and molecular masses, average atomic mass",
+        "Mole concept, molar mass, percentage composition",
+        "Empirical and molecular formulae",
+        "Chemical equations and stoichiometry (limiting reagent)"
+      ],
+      "prerequisites": [],
+      "ncert": [
+        "Class 11 Ch.1 Some Basic Concepts of Chemistry"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "atomic-structure",
+      "subject": "Chemistry",
+      "branch": "Physical Chemistry",
+      "unit": 2,
+      "title": "Atomic Structure",
+      "subtopics": [
+        "Electromagnetic radiation, Planck relation $E=h\\nu$",
+        "Photoelectric effect and line (hydrogen) spectrum",
+        "Bohr model: postulates, orbit radius and energy $E_n=-13.6/n^2$ eV, limitations",
+        "Dual nature of matter: de Broglie relation",
+        "Heisenberg uncertainty principle",
+        "Quantum mechanical model: orbitals as one-electron wave functions, $\\psi$ and $|\\psi|^2$ vs $r$ for 1s/2s",
+        "Quantum numbers and their significance; shapes of s, p, d orbitals",
+        "Electron spin; filling rules: Aufbau, Pauli exclusion, Hund's rule",
+        "Electronic configuration; extra stability of half-filled and fully filled orbitals"
+      ],
+      "prerequisites": [
+        "some-basic-concepts"
+      ],
+      "ncert": [
+        "Class 11 Ch.2 Structure of Atom"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "chemical-bonding",
+      "subject": "Chemistry",
+      "branch": "Physical Chemistry",
+      "unit": 3,
+      "title": "Chemical Bonding and Molecular Structure",
+      "subtopics": [
+        "Kossel–Lewis approach; ionic vs covalent bond formation",
+        "Ionic bond: factors favouring formation, lattice enthalpy (Born–Haber idea)",
+        "Electronegativity, Fajans' rules, dipole moment",
+        "VSEPR theory and shapes of simple molecules",
+        "Valence bond theory, hybridisation (sp, sp², sp³, sp³d…), resonance",
+        "Molecular orbital theory: LCAO, bonding/antibonding MOs, σ and π bonds",
+        "MO configurations of homonuclear diatomics, bond order, bond length and bond energy",
+        "Metallic bonding (elementary), hydrogen bonding and its applications"
+      ],
+      "prerequisites": [
+        "atomic-structure"
+      ],
+      "ncert": [
+        "Class 11 Ch.4 Chemical Bonding and Molecular Structure"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "chemical-thermodynamics",
+      "subject": "Chemistry",
+      "branch": "Physical Chemistry",
+      "unit": 4,
+      "title": "Chemical Thermodynamics",
+      "subtopics": [
+        "System/surroundings, extensive and intensive properties, state functions, entropy, types of processes",
+        "First law: work, heat, internal energy, enthalpy $H=U+PV$",
+        "Heat capacity and molar heat capacity ($C_P$, $C_V$)",
+        "Hess's law; enthalpies of formation, combustion, bond dissociation, atomisation, solution, etc.",
+        "Second law: spontaneity, $\\Delta S_{universe}$ and $\\Delta G$ criteria",
+        "$\\Delta G^\\circ$ and equilibrium constant, $\\Delta G^\\circ=-RT\\ln K$"
+      ],
+      "prerequisites": [
+        "some-basic-concepts"
+      ],
+      "ncert": [
+        "Class 11 Ch.6 Thermodynamics"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "solutions",
+      "subject": "Chemistry",
+      "branch": "Physical Chemistry",
+      "unit": 5,
+      "title": "Solutions",
+      "subtopics": [
+        "Concentration units: molarity, molality, mole fraction, % (mass/volume)",
+        "Vapour pressure, Raoult's law, ideal and non-ideal solutions, vapour pressure–composition plots",
+        "Colligative properties: relative lowering of vapour pressure, elevation of boiling point, depression of freezing point, osmotic pressure",
+        "Molecular mass from colligative properties",
+        "Abnormal molar mass, van't Hoff factor and degree of association/dissociation"
+      ],
+      "prerequisites": [
+        "some-basic-concepts",
+        "chemical-thermodynamics"
+      ],
+      "ncert": [
+        "Class 12 Ch.1 Solutions"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "equilibrium",
+      "subject": "Chemistry",
+      "branch": "Physical Chemistry",
+      "unit": 6,
+      "title": "Equilibrium",
+      "subtopics": [
+        "Dynamic equilibrium; physical equilibria (solid–liquid, liquid–gas) and Henry's law",
+        "Law of chemical equilibrium, $K_c$ and $K_p$, relation $K_p=K_c(RT)^{\\Delta n}$",
+        "Significance of $\\Delta G$ and $\\Delta G^\\circ$; factors affecting equilibrium (concentration, pressure, temperature, catalyst)",
+        "Le Chatelier's principle",
+        "Ionic equilibrium: strong/weak electrolytes, ionisation",
+        "Acids and bases: Arrhenius, Brønsted–Lowry, Lewis; ionisation constants",
+        "Ionisation of water, pH scale, common ion effect",
+        "Salt hydrolysis and pH of salt solutions, solubility product $K_{sp}$, buffer solutions"
+      ],
+      "prerequisites": [
+        "some-basic-concepts",
+        "solutions"
+      ],
+      "ncert": [
+        "Class 11 Ch.7 Equilibrium"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "redox-electrochemistry",
+      "subject": "Chemistry",
+      "branch": "Physical Chemistry",
+      "unit": 7,
+      "title": "Redox Reactions and Electrochemistry",
+      "subtopics": [
+        "Oxidation/reduction concepts, oxidation number rules, balancing redox reactions",
+        "Metallic and electrolytic conduction, conductance, molar conductivity and its variation with concentration",
+        "Kohlrausch's law and applications",
+        "Galvanic and electrolytic cells, electrode potentials, standard electrode potential",
+        "Cell reaction, EMF measurement, Nernst equation and applications",
+        "Cell potential and Gibbs energy, $\\Delta G=-nFE_{cell}$",
+        "Dry cell, lead accumulator, fuel cells"
+      ],
+      "prerequisites": [
+        "equilibrium",
+        "chemical-thermodynamics"
+      ],
+      "ncert": [
+        "Class 11 Ch.8 Redox Reactions",
+        "Class 12 Ch.2 Electrochemistry"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "chemical-kinetics",
+      "subject": "Chemistry",
+      "branch": "Physical Chemistry",
+      "unit": 8,
+      "title": "Chemical Kinetics",
+      "subtopics": [
+        "Rate of reaction and factors affecting rate",
+        "Elementary/complex reactions, order and molecularity, rate law and rate constant units",
+        "Zero and first order: differential and integrated rate equations, half-lives",
+        "Temperature dependence, Arrhenius equation, activation energy",
+        "Collision theory of bimolecular gaseous reactions (no derivation)"
+      ],
+      "prerequisites": [
+        "equilibrium"
+      ],
+      "ncert": [
+        "Class 12 Ch.3 Chemical Kinetics"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "periodicity",
+      "subject": "Chemistry",
+      "branch": "Inorganic Chemistry",
+      "unit": 9,
+      "title": "Classification of Elements and Periodicity in Properties",
+      "subtopics": [
+        "Modern periodic law, s/p/d/f blocks",
+        "Periodic trends: atomic and ionic radii, ionisation enthalpy",
+        "Electron gain enthalpy, valence, oxidation states, chemical reactivity trends"
+      ],
+      "prerequisites": [
+        "atomic-structure"
+      ],
+      "ncert": [
+        "Class 11 Ch.3 Classification of Elements and Periodicity in Properties"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "p-block",
+      "subject": "Chemistry",
+      "branch": "Inorganic Chemistry",
+      "unit": 10,
+      "title": "p-Block Elements (Groups 13–18)",
+      "subtopics": [
+        "Electronic configuration and general trends across periods and down groups",
+        "Unique behaviour of the first element in each group",
+        "Group-wise NCERT facts: trends, oxidation states, compounds and anomalous properties (detailed NCERT study required)"
+      ],
+      "prerequisites": [
+        "periodicity"
+      ],
+      "ncert": [
+        "Class 12 Ch.7 The p-Block Elements"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "d-f-block",
+      "subject": "Chemistry",
+      "branch": "Inorganic Chemistry",
+      "unit": 11,
+      "title": "d- and f-Block Elements",
+      "subtopics": [
+        "Electronic configurations, occurrence and characteristics of transition elements",
+        "First-row trends: physical properties, ionisation enthalpies, atomic radii",
+        "Oxidation states, colour, catalytic behaviour, magnetism, complex formation",
+        "Interstitial compounds and alloy formation",
+        "$K_2Cr_2O_7$ and $KMnO_4$: preparation, properties, uses",
+        "Lanthanoids: configuration, oxidation states, lanthanoid contraction",
+        "Actinoids: configuration and oxidation states"
+      ],
+      "prerequisites": [
+        "periodicity"
+      ],
+      "ncert": [
+        "Class 12 Ch.8 The d- and f-Block Elements"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "coordination-compounds",
+      "subject": "Chemistry",
+      "branch": "Inorganic Chemistry",
+      "unit": 12,
+      "title": "Coordination Compounds",
+      "subtopics": [
+        "Werner's theory, ligands, coordination number, denticity, chelation",
+        "IUPAC nomenclature of mononuclear coordination compounds",
+        "Isomerism in coordination compounds",
+        "Bonding: valence bond approach and crystal field theory basics",
+        "Colour and magnetic properties from CFT",
+        "Importance: qualitative analysis, metal extraction, biological systems"
+      ],
+      "prerequisites": [
+        "chemical-bonding",
+        "d-f-block"
+      ],
+      "ncert": [
+        "Class 12 Ch.9 Coordination Compounds"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "purification-characterisation",
+      "subject": "Chemistry",
+      "branch": "Organic Chemistry",
+      "unit": 13,
+      "title": "Purification and Characterisation of Organic Compounds",
+      "subtopics": [
+        "Crystallisation, sublimation, distillation, differential extraction, chromatography — principles and applications",
+        "Qualitative detection of N, S, P and halogens (Lassaigne-type tests)",
+        "Quantitative estimation basics: C, H, N, halogens, S, P",
+        "Empirical/molecular formula from analysis data; numerical problems"
+      ],
+      "prerequisites": [
+        "some-basic-concepts"
+      ],
+      "ncert": [
+        "Class 11 Ch.12 Organic Chemistry – Basic Principles and Techniques"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "organic-basics-goc",
+      "subject": "Chemistry",
+      "branch": "Organic Chemistry",
+      "unit": 14,
+      "title": "Some Basic Principles of Organic Chemistry (GOC)",
+      "subtopics": [
+        "Tetravalency of carbon, shapes via hybridisation (s, p)",
+        "Classification by functional groups; homologous series",
+        "Isomerism: structural and stereo-",
+        "IUPAC and trivial nomenclature",
+        "Bond fission: homolytic/heterolytic; radicals, carbocations, carbanions and stabilities",
+        "Electrophiles and nucleophiles",
+        "Electronic effects: inductive, electromeric, resonance, hyperconjugation",
+        "Reaction types: substitution, addition, elimination, rearrangement"
+      ],
+      "prerequisites": [
+        "chemical-bonding"
+      ],
+      "ncert": [
+        "Class 11 Ch.12 Organic Chemistry – Basic Principles and Techniques"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "hydrocarbons",
+      "subject": "Chemistry",
+      "branch": "Organic Chemistry",
+      "unit": 15,
+      "title": "Hydrocarbons",
+      "subtopics": [
+        "Classification, isomerism, IUPAC nomenclature, general preparations, properties",
+        "Alkanes: conformations (Newman/sawhorse for ethane), halogenation mechanism",
+        "Alkenes: geometrical isomerism, electrophilic addition mechanism, Markovnikov vs peroxide effect, ozonolysis, polymerisation",
+        "Alkynes: acidic character, additions (H₂, halogens, water, HX), polymerisation",
+        "Aromatics: benzene structure and aromaticity, electrophilic substitution (halogenation, nitration, Friedel–Crafts), directive influence in monosubstituted benzene"
+      ],
+      "prerequisites": [
+        "organic-basics-goc"
+      ],
+      "ncert": [
+        "Class 11 Ch.13 Hydrocarbons"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "haloalkanes-haloarenes",
+      "subject": "Chemistry",
+      "branch": "Organic Chemistry",
+      "unit": 16,
+      "title": "Organic Compounds Containing Halogens",
+      "subtopics": [
+        "General preparations, properties and reactions",
+        "Nature of the C–X bond",
+        "Substitution mechanisms $S_N1$/$S_N2$ (and $S_NAr$ idea for haloarenes)",
+        "Uses and environmental effects: chloroform, iodoform, freons, DDT"
+      ],
+      "prerequisites": [
+        "organic-basics-goc"
+      ],
+      "ncert": [
+        "Class 12 Ch.10 Haloalkanes and Haloarenes"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "organic-oxygen",
+      "subject": "Chemistry",
+      "branch": "Organic Chemistry",
+      "unit": 17,
+      "title": "Organic Compounds Containing Oxygen",
+      "subtopics": [
+        "Alcohols: 1°/2°/3° identification, dehydration mechanism",
+        "Phenols: acidic nature, electrophilic substitution (halogenation, nitration, sulphonation), Reimer–Tiemann reaction",
+        "Ethers: structure (preparation/reactions per NCERT)",
+        "Aldehydes & ketones: carbonyl reactivity, nucleophilic addition, HCN/NH₃ derivatives, Grignard, oxidation/reduction (Wolff–Kishner, Clemmensen), α-H acidity, aldol, Cannizzaro, haloform, distinguishing tests",
+        "Carboxylic acids: acidic strength and factors affecting it"
+      ],
+      "prerequisites": [
+        "organic-basics-goc"
+      ],
+      "ncert": [
+        "Class 12 Ch.11 Alcohols, Phenols and Ethers",
+        "Class 12 Ch.12 Aldehydes, Ketones and Carboxylic Acids"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "organic-nitrogen",
+      "subject": "Chemistry",
+      "branch": "Organic Chemistry",
+      "unit": 18,
+      "title": "Organic Compounds Containing Nitrogen",
+      "subtopics": [
+        "Amines: nomenclature, classification, structure",
+        "Basic character of amines; distinction of 1°, 2°, 3° amines",
+        "Diazonium salts and their synthetic importance (coupling, replacement reactions)"
+      ],
+      "prerequisites": [
+        "organic-basics-goc"
+      ],
+      "ncert": [
+        "Class 12 Ch.13 Amines"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "biomolecules",
+      "subject": "Chemistry",
+      "branch": "Organic Chemistry",
+      "unit": 19,
+      "title": "Biomolecules",
+      "subtopics": [
+        "Carbohydrates: classification, aldoses/ketoses, glucose and fructose, sucrose/lactose/maltose constituents",
+        "Proteins: α-amino acids, peptide bond, 1°–4° structure (qualitative), denaturation, enzymes",
+        "Vitamins: classification and functions",
+        "Nucleic acids: constitution and biological functions of DNA/RNA",
+        "Hormones: general introduction"
+      ],
+      "prerequisites": [
+        "organic-oxygen"
+      ],
+      "ncert": [
+        "Class 12 Ch.14 Biomolecules"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "practical-chemistry",
+      "subject": "Chemistry",
+      "branch": "Organic/Inorganic Practical",
+      "unit": 20,
+      "title": "Principles Related to Practical Chemistry",
+      "subtopics": [
+        "Detection of extra elements (N, S, halogens) and functional groups (–OH alcoholic/phenolic, carbonyl, –COOH, –NH₂)",
+        "Preparations: Mohr's salt, potash alum; acetanilide, p-nitroacetanilide, aniline yellow, iodoform",
+        "Titrimetry: acid–base indicators, oxalic acid vs KMnO₄, Mohr's salt vs KMnO₄",
+        "Salt analysis cations: Pb²⁺, Cu²⁺, Al³⁺, Fe³⁺, Zn²⁺, Ni²⁺, Ca²⁺, Ba²⁺, Mg²⁺, NH₄⁺",
+        "Salt analysis anions: CO₃²⁻, S²⁻, SO₄²⁻, NO₃⁻, NO₂⁻, Cl⁻, Br⁻, I⁻ (insoluble salts excluded)",
+        "Enthalpy of solution of CuSO₄; enthalpy of neutralisation (strong acid–strong base)",
+        "Lyophilic/lyophobic sols; kinetics of iodide–H₂O₂ reaction"
+      ],
+      "prerequisites": [
+        "purification-characterisation"
+      ],
+      "ncert": [
+        "Class 12 Ch.15 Practical Chemistry (NCERT exercises)"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "sets-relations-functions",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 1,
+      "title": "Sets, Relations and Functions",
+      "subtopics": [
+        "Sets and representation; union, intersection, complement and their algebra",
+        "Power set, Venn diagrams",
+        "Relations: types, equivalence relations",
+        "Functions: one-one, into, onto; composition and inverse of functions",
+        "Domain and range, graphs of standard functions"
+      ],
+      "prerequisites": [],
+      "ncert": [
+        "Class 11 Ch.1 Sets",
+        "Class 11 Ch.2 Relations and Functions"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "complex-numbers-quadratics",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 2,
+      "title": "Complex Numbers and Quadratic Equations",
+      "subtopics": [
+        "Complex numbers $a+ib$, algebra, modulus and argument",
+        "Argand diagram and geometric meaning of operations",
+        "Quadratic equations in real and complex systems; discriminant",
+        "Relations between roots and coefficients; formation of equation with given roots",
+        "Nature of roots and common roots"
+      ],
+      "prerequisites": [
+        "sets-relations-functions"
+      ],
+      "ncert": [
+        "Class 11 Ch.4 Complex Numbers and Quadratic Equations"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "matrices-determinants",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 3,
+      "title": "Matrices and Determinants",
+      "subtopics": [
+        "Matrices: types and algebra",
+        "Determinants of order 2 and 3, evaluation, area of triangle",
+        "Adjoint and inverse of a square matrix",
+        "Consistency and solution of simultaneous linear equations in 2–3 variables"
+      ],
+      "prerequisites": [
+        "sets-relations-functions"
+      ],
+      "ncert": [
+        "Class 12 Ch.3 Matrices",
+        "Class 12 Ch.4 Determinants"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "permutations-combinations",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 4,
+      "title": "Permutations and Combinations",
+      "subtopics": [
+        "Fundamental principle of counting",
+        "$P(n,r)$ and $C(n,r)$ meanings and simple applications",
+        "Arrangements vs selections, restrictions"
+      ],
+      "prerequisites": [
+        "sets-relations-functions"
+      ],
+      "ncert": [
+        "Class 11 Ch.6 Permutations and Combinations"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "binomial-theorem",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 5,
+      "title": "Binomial Theorem and Its Simple Applications",
+      "subtopics": [
+        "Binomial theorem for positive integral index",
+        "General term and middle term",
+        "Simple applications (divisibility, remainders, coefficient problems)"
+      ],
+      "prerequisites": [
+        "sequence-series"
+      ],
+      "ncert": [
+        "Class 11 Ch.8 Binomial Theorem"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "sequence-series",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 6,
+      "title": "Sequence and Series",
+      "subtopics": [
+        "Arithmetic progression: $n$th term and sum",
+        "Geometric progression: $n$th term and sum (finite/infinite)",
+        "Arithmetic and geometric means between two numbers",
+        "Relation between A.M. and G.M."
+      ],
+      "prerequisites": [
+        "sets-relations-functions"
+      ],
+      "ncert": [
+        "Class 11 Ch.9 Sequences and Series"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "limits-continuity-differentiability",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 7,
+      "title": "Limit, Continuity and Differentiability",
+      "subtopics": [
+        "Algebra of functions; polynomial, rational, trigonometric, logarithmic, exponential and inverse functions; graphs",
+        "Limits: standard limits, L'Hôpital intuition is NOT in syllabus — factorisation/rationalisation methods",
+        "Continuity and differentiability, chain/product/quotient rules",
+        "Derivatives: trigonometric, inverse-trigonometric, logarithmic, exponential, composite and implicit; up to second order",
+        "Applications: rate of change, monotonicity (increasing/decreasing), maxima and minima of one-variable functions"
+      ],
+      "prerequisites": [
+        "sets-relations-functions",
+        "trigonometry"
+      ],
+      "ncert": [
+        "Class 11 Ch.12 Limits and Derivatives",
+        "Class 12 Ch.5 Continuity and Differentiability",
+        "Class 12 Ch.6 Application of Derivatives"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "integral-calculus",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 8,
+      "title": "Integral Calculus",
+      "subtopics": [
+        "Integral as anti-derivative; fundamental integrals",
+        "Substitution, by parts, partial fractions, trigonometric identities",
+        "Standard forms: $\\int dx/(x^2+a^2)$, $\\int dx/\\sqrt{x^2\\pm a^2}$, $\\int dx/(a^2-x^2)$ families and quadratic-denominator reductions",
+        "Fundamental theorem of calculus, properties of definite integrals",
+        "Evaluation of definite integrals; areas bounded by simple curves in standard forms"
+      ],
+      "prerequisites": [
+        "limits-continuity-differentiability"
+      ],
+      "ncert": [
+        "Class 12 Ch.7 Integrals",
+        "Class 12 Ch.8 Application of Integrals"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "differential-equations",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 9,
+      "title": "Differential Equations",
+      "subtopics": [
+        "Order and degree of an ODE",
+        "Separation of variables",
+        "Homogeneous equations",
+        "Linear equation $\\frac{dy}{dx}+p(x)y=q(x)$ and integrating factor"
+      ],
+      "prerequisites": [
+        "integral-calculus"
+      ],
+      "ncert": [
+        "Class 12 Ch.9 Differential Equations"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "coordinate-geometry",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 10,
+      "title": "Co-ordinate Geometry",
+      "subtopics": [
+        "Cartesian coordinates, distance and section formulae, locus",
+        "Straight lines: all forms, slope, parallel/perpendicular, intercepts, intersection, angle between lines, concurrence",
+        "Distance of point from line; centroid, orthocentre, circumcentre of a triangle",
+        "Circles: standard and general forms, centre/radius, diameter endpoints form, line–circle intersection",
+        "Conic sections: parabola, ellipse, hyperbola in standard forms"
+      ],
+      "prerequisites": [
+        "sets-relations-functions"
+      ],
+      "ncert": [
+        "Class 11 Ch.10 Straight Lines",
+        "Class 11 Ch.11 Conic Sections"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "three-dimensional-geometry",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 11,
+      "title": "Three Dimensional Geometry",
+      "subtopics": [
+        "Coordinates in space, distance between points, section formula",
+        "Direction ratios and direction cosines; angle between lines",
+        "Equation of a line in 3D",
+        "Skew lines: shortest distance and its equation"
+      ],
+      "prerequisites": [
+        "coordinate-geometry",
+        "vector-algebra"
+      ],
+      "ncert": [
+        "Class 12 Ch.11 Three Dimensional Geometry"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "vector-algebra",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 12,
+      "title": "Vector Algebra",
+      "subtopics": [
+        "Vectors and scalars, addition of vectors",
+        "Components in 2D and 3D",
+        "Scalar (dot) product, vector (cross) product, applications"
+      ],
+      "prerequisites": [
+        "coordinate-geometry"
+      ],
+      "ncert": [
+        "Class 12 Ch.10 Vector Algebra"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "statistics-probability",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 13,
+      "title": "Statistics and Probability",
+      "subtopics": [
+        "Mean, median, mode for grouped/ungrouped data",
+        "Dispersion: mean deviation, variance, standard deviation (grouped/ungrouped)",
+        "Probability of an event; addition and multiplication theorems",
+        "Conditional probability, Bayes' theorem",
+        "Probability distribution of a random variable"
+      ],
+      "prerequisites": [
+        "permutations-combinations"
+      ],
+      "ncert": [
+        "Class 11 Ch.14 Statistics",
+        "Class 12 Ch.13 Probability"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "slug": "trigonometry",
+      "subject": "Mathematics",
+      "branch": null,
+      "unit": 14,
+      "title": "Trigonometry",
+      "subtopics": [
+        "Trigonometric identities and functions",
+        "Inverse trigonometric functions and their properties (principal values)"
+      ],
+      "prerequisites": [
+        "sets-relations-functions"
+      ],
+      "ncert": [
+        "Class 11 Ch.3 Trigonometric Functions"
+      ],
+      "status": "deep",
+      "sources": [
+        "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
+      ],
+      "lastVerified": "2026-12-28"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "comment": "JEE NOTES design tokens v2 (2026-12-28). Source of truth for css/styles.css. In Figma: create Variables with these names/groups and collections Light/Dark, or import via Tokens Studio. The Figma connector could validate credentials but was denied folder listing (Invalid scope), so this file is the portable hand-off until a file link is shared.",
+  "color": {
+    "paper": { "light": "#F7F5EF", "dark": "#0C1322" },
+    "surface": { "light": "#FFFFFF", "dark": "#131E30" },
+    "surface2": { "light": "#EFECE3", "dark": "#1A2739" },
+    "ink": { "light": "#12233A", "dark": "#EAF0F8" },
+    "muted": { "light": "#5A6B84", "dark": "#9FB2C8" },
+    "line": { "light": "#E3DED2", "dark": "#2A3A52" },
+    "accent": { "light": "#0E7C6B", "dark": "#5EEAD4" },
+    "accentInk": { "light": "#4338CA", "dark": "#A5B4FC" },
+    "hero": { "light": "#12233A", "dark": "#0A1B30" },
+    "formulaBg": { "light": "#FFFBEB", "dark": "#2A2110" },
+    "formulaLine": { "light": "#F2D492", "dark": "#6B5416" },
+    "warnBg": { "light": "#FFF4D6", "dark": "#33270E" },
+    "good": "#047857",
+    "bad": "#DC2626",
+    "subjectPhysics": "#4F46E5",
+    "subjectChemistry": "#0F766E",
+    "subjectMathematics": "#C05621"
+  },
+  "typography": {
+    "display": { "fontFamily": "Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif", "h1": "40px/1.16", "h2": "24px/1.3", "note": "Serif display = textbook identity; system fonts only, zero webfont payload for low-end phones." },
+    "body": { "fontFamily": "system-ui, -apple-system, Segoe UI, Roboto, sans-serif", "base": "16px/1.65", "small": "13.5px/1.5" }
+  },
+  "spacing": { "unit": 4, "scale": [4, 8, 12, 16, 20, 24, 32, 40], "cardPadding": 20, "gapLayout": 22 },
+  "radius": { "card": 16, "control": 10, "chip": 999 },
+  "shadow": { "card": "0 1px 2px rgba(16,24,40,.05), 0 10px 28px rgba(16,24,40,.06)" },
+  "breakpoints": { "tablet": 900, "phone": 420 },
+  "components": [
+    "TopBar (brand mark + search + theme/reading toggles)",
+    "SideNav (section label, NavItem with active bar, subject dot, progress mini-bar, coverage card)",
+    "HeroPanel (dark ink panel, eyebrow, serif H1, lede, StatTile x4)",
+    "SubjectCard (monogram tile, unit/deep counts, progress bar)",
+    "ChapterRow (unit number, title, branch badge, subtopic progress, status badge)",
+    "Badge/Chip (deep vs foundation states)",
+    "FormulaBlock (amber-tinted KaTeX panel)",
+    "Callout (mistakes/warnings, left rule)",
+    "QuizOption (default / correct / wrong states)",
+    "Flashcard (front prompt, click-to-reveal KaTeX back, deck controls)",
+    "AnimPanel (canvas stage, slider controls, live readout)"
+  ]
+}
