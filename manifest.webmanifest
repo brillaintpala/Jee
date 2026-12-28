@@ -1,0 +1,10 @@
+{
+  "name": "JEE NOTES",
+  "short_name": "JEE NOTES",
+  "description": "JEE Main Physics, Chemistry and Mathematics notes, animations and practice — mapped to the official NTA syllabus.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f7f3",
+  "theme_color": "#0f766e"
+}

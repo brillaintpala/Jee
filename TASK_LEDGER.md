@@ -1,0 +1,57 @@
+# TASK_LEDGER.md — completed, pending and blocked work
+
+_Rules from the master prompt (§19–20): coverage is measured against `SYLLABUS_MANIFEST.json`; a foundation page is never counted complete; unfinished work is labelled, never hidden. Update this file every milestone._
+
+## Phase 1 — Research and audit
+- [x] Audit source repository (1,663 files inventoried; see docs/source-inventory-summary.md)
+- [x] Licensing decision recorded (no redistribution of stripped-licence PDFs; RESEARCH_LOG.md §1)
+- [x] Official NTA syllabus obtained and read unit-by-unit (Paper 1, 2026 bulletin, verified 2026-12-28)
+- [x] Master syllabus manifest created (54 units, 312 subtopics, prerequisites, NCERT mapping)
+- [ ] Structured review of the 25 reference websites (§16 list) — strengths/weaknesses/what to learn
+- [ ] Per-chapter research records (claims verified, conflicts, corrections) as deep chapters are written
+
+## Phase 2 — Foundation (done this milestone)
+- [x] Static, dependency-light architecture: HTML/CSS/vanilla JS, no build step (fast on low-end devices, GitHub-Pages-ready)
+- [x] Design system (light/dark, reading mode, subject colour coding, responsive, reduced-motion aware): `css/styles.css`
+- [x] Hash routing: home dashboard, subject pages, chapter pages, practice, revise, syllabus manifest
+- [x] Content engine from the manifest (`js/syllabus-data.js`, `js/chapters.js`)
+- [x] Mathematical rendering via KaTeX (CDN) with offline text fallback; brace-balance tests
+- [x] Search across chapter titles and subtopics
+
+## Phase 3 — Educational content (in progress: 10 / 54 deep)
+Deep chapters published (full notes + formula sheet + misconceptions + summary):
+Units & Measurements · Kinematics · Laws of Motion · Some Basic Concepts · Atomic Structure · Chemical Bonding · Sets/Relations/Functions · Complex Numbers & Quadratics · Limits/Continuity/Differentiability · Trigonometry.
+
+- [ ] Deep notes for the remaining 44 units (their foundation pages with official scope + checklist are live and labelled)
+- [ ] Worked-example and graph coverage review per chapter against NCERT mapping
+- [ ] Research record per chapter in RESEARCH_LOG.md (§10 of spec)
+
+## Phase 4 — Interactive learning (foundation done)
+- [x] Animations: projectile lab, SHM lab, Argand-plane lab, tangent explorer (`js/animations.js`) — sliders, play/pause/reset, live values, reduced-motion starts paused
+- [x] Original question bank: 30 questions (3 per deep chapter) with hints, solutions, wrong-route explanations
+- [x] Question modes: chapter practice (in-page) + mixed/subject/chapter practice engine
+- [x] Verified lecture links (3) with “research pending” elsewhere — no fabricated links
+- [ ] Animations for remaining visual topics (fields, optics, thermo, bonding/MO, conics, integration-as-area…)
+- [ ] Lecture-based original notes/quizzes and flashcards from lectures (requires watching/recorded scope per lecture)
+- [ ] Genuine PYQs with verified answer keys (source-recorded per §4 of RESEARCH_LOG)
+
+## Phase 5 — Personalisation (done, local-first)
+- [x] Progress dashboard (subtopic checklists = manifest), bookmarks, personal notes, mistake notebook, formula flashcards — all persisted in localStorage, no account required
+- [x] Study tools page (flashcards + mistakes with spaced re-attempt flow)
+- [ ] Optional account sync (only if a backend is ever justified; local-first is a feature, not a gap)
+
+## Phase 6 — Optimisation & QA (partial)
+- [x] Automated data tests (`node tests/validate-data.js` — 19 checks; see QA_REPORT.md)
+- [x] SEO basics: unique titles/descriptions, semantic HTML, robots.txt, OG tags (hash routing noted as a limitation — see below)
+- [ ] Lighthouse audit on the deployed URL (Performance/Accessibility/Best Practices/SEO) and fixes
+- [ ] Mobile viewport + keyboard walkthrough on a real device/emulator; broken-link sweep of lecture URLs
+- [ ] Consider static generation (SSG) so every chapter is a real crawlable URL — current hash routes are app-style, which limits SEO (§13)
+
+## Phase 7 — Deployment (pending owner action)
+- [ ] Merge branch → GitHub Pages from `main` (instructions in README.md)
+- [ ] Verify production URL on mobile; submit sitemap to Search Console with the real domain
+- [ ] Generate `sitemap.xml` with the confirmed production base URL (scripted placeholder intentionally not shipped with a guessed domain)
+
+## Blocked / external dependencies
+- NTA 2027 bulletin: not published as of 2026-12-28 → manifest stands on the 2026 bulletin; re-diff on release.
+- PYQ corpus: needs verified official papers/keys before any “PYQ” label is used.
