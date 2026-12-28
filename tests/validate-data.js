@@ -12,6 +12,9 @@ require("../js/chapters-part7.js");
 require("../js/chapters-part8.js");
 require("../js/chapters-part9.js");
 require("../js/chapters-part10.js");
+require("../js/chapters-enrich-physics.js");
+require("../js/chapters-enrich-chemistry.js");
+require("../js/chapters-enrich-maths.js");
 const questions = require("../js/questions.js");
 require("../js/questions-part2.js");
 require("../js/questions-part3.js");
@@ -87,6 +90,12 @@ ok(lectures.every((l) => l.verified), "every lecture carries a verification stam
 const appSrc = fs.readFileSync("js/app.js", "utf8");
 const idxSrc = fs.readFileSync("index.html", "utf8");
 const cssSrc = fs.readFileSync("css/styles.css", "utf8");
+/* Depth layer: every chapter must carry the enrichment sections (source-library pass, 2026-12-28) */
+ok(manifest.every((u) => chapters[u.slug] && chapters[u.slug].sections.length >= 6 &&
+   chapters[u.slug].sections.some((s) => /Depth layer/.test(s.h))),
+  "every chapter has Depth-layer enrichment sections");
+ok(manifest.every((u) => chapters[u.slug] && chapters[u.slug].misconceptions.length >= 5),
+  "every chapter lists at least 5 misconceptions");
 ok(idxSrc.includes('id="verifyBanner"') && appSrc.includes("Unverified details") &&
    appSrc.includes("Verification status") && appSrc.includes("not a verified PYQ") &&
    cssSrc.includes(".verify-warning") && cssSrc.includes(".badge.unverified"),

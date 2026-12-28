@@ -53,3 +53,12 @@ User requirement: give the user a warning wherever displayed content is unverifi
 - Every practice question card (before answering): "Original — not a verified PYQ" badge + explanation.
 - Syllabus manifest page: "Unverified against 2027" warning; home coverage note updated.
 - Regression test added (banner + lecture + chapter + question warnings + styles must exist): suite now **20 checks, all passing**.
+
+## Milestone 5 — Source-library depth pass (2026-12-28)
+
+User direction: notes were basic; go through the supplied PDFs. Actions and honest scope:
+- Inventoried all **1,663 files (1,658 PDFs, 7.37 GB)** of `rishabnayakai28/IIT-JEE-Materials` via the GitHub tree; keyword-classified 804 files directly to chapters, the rest identified as full books, test papers, answer keys or coded sheets (Resonance codes decoded by reading samples — e.g. BIN = Basic Inorganic Nomenclature, not binomial).
+- Core-read set: 2 theory PDFs × 47 chapters (Bansal/Resonance/VMC/Allen/Narayana), fetched blob-by-blob and read — text extraction where possible; most Bansal PDFs are scans (no text layer), so pages were rendered with PyMuPDF and read visually (bonding/electrostatics samples confirm 73–97 pp narrative module treatment vs ~2 pp prior notes). Page counts per chapter recorded in `docs/source-library-map.md`.
+- Deliverable: `js/chapters-enrich-physics/chemistry/maths.js` (~159 KB original writing) — 2 Depth-layer sections, ≥2 extra misconceptions and ≥1 extra formula per chapter for all 54 chapters.
+- Tests: suite extended to **22 checks, all passing** (depth sections present on all 54; ≥5 misconceptions each; **365 formulas** brace-balanced). HTTP smoke: index + enrichment files 200.
+- Honest limit: not every page of all 1,658 PDFs was OCR'd (the collection is mostly test papers/answer keys and duplication across publishers); every file was inventoried and classified, and the theory core per chapter was read. Remaining depth work is per-chapter verification re-reads (TASK_LEDGER).

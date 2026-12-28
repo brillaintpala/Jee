@@ -23,6 +23,7 @@ Deep chapters published (full notes + formula sheet + misconceptions + summary):
 Units & Measurements · Kinematics · Laws of Motion · Some Basic Concepts · Atomic Structure · Chemical Bonding · Sets/Relations/Functions · Complex Numbers & Quadratics · Limits/Continuity/Differentiability · Trigonometry · Work-Energy-Power · Rotational Motion · Gravitation · Oscillations & Waves · Chemical Thermodynamics · Solutions · Equilibrium · Redox & Electrochemistry · Chemical Kinetics · Periodicity · Matrices & Determinants · Permutations & Combinations · Sequence & Series · Integral Calculus · Coordinate Geometry.
 
 - [x] Deep notes for all 54 units (batches in js/chapters*.js; enforced by tests)
+- [x] Source-library depth pass: all 1,663 supplied PDFs inventoried/classified; core theory PDFs read per chapter; Depth-layer sections on all 54 chapters (docs/source-library-map.md)
 - [ ] Per-chapter verification re-reads against NCERT mapping (rolling review)
 - [x] UI v2 design system from Figma-style tokens (`design/design-tokens.json`, `docs/FIGMA_UI_NOTES.md`, `css/styles.css` rewrite) — Figma file access pending a shared file link (connector denied team-folder listing, Invalid scope)
 - [ ] Recreate/verify tokens+components inside Figma once a file link is provided
@@ -45,7 +46,7 @@ Units & Measurements · Kinematics · Laws of Motion · Some Basic Concepts · A
 - [ ] Optional account sync (only if a backend is ever justified; local-first is a feature, not a gap)
 
 ## Phase 6 — Optimisation & QA (partial)
-- [x] Automated data tests (`node tests/validate-data.js` — 20 checks; see QA_REPORT.md)
+- [x] Automated data tests (`node tests/validate-data.js` — 22 checks; see QA_REPORT.md)
 - [x] Unverified-content warnings displayed to users (banner, lecture/chapter/question/syllabus warnings — regression-tested)
 - [x] SEO basics: unique titles/descriptions, semantic HTML, robots.txt, OG tags (hash routing noted as a limitation — see below)
 - [ ] Lighthouse audit on the deployed URL (Performance/Accessibility/Best Practices/SEO) and fixes

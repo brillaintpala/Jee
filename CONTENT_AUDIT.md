@@ -27,6 +27,10 @@ _Status: **deep** = full notes + formula sheet + misconceptions + summary publis
 
 Concept-first exposition with derivations where the syllabus demands them, formula interpretation, ≥1 fully worked example, named misconceptions, NCERT mapping checked against the manifest, ≥3 original questions with hints/solutions. Automated enforcement: `node tests/validate-data.js` (20 checks).
 
+## Depth layer from the supplied PDF library (2026-12-28, user-directed rework)
+
+User feedback: the original notes were too basic versus the supplied collection. Response: the full collection (`rishabnayakai28/IIT-JEE-Materials`, 1,663 files / 7.37 GB) was inventoried path-by-path and classified to chapters; a core theory set (two chapter PDFs per chapter for 47 chapters — Bansal modules, Resonance theory sheets, VMC/Allen/Narayana material) was downloaded and read (text-extracted where a text layer exists, page-rendered and read where scanned); typical module depth is 30–97 pages per chapter. Every chapter now carries two **Depth layer** sections (second-level methods/exception classes + a level-2 worked example), ≥5 misconceptions and an extra formula sheet entry (~110 new formulas; 365 total brace-checked). See `docs/source-library-map.md` for per-chapter file counts and core-read page counts. All enrichment text is original writing informed by those patterns — no PDF content is reproduced or hosted (licence pages absent per owner).
+
 ## Known limitations (tracked, not hidden)
 
 1. Manifest pinned to the **2026** NTA bulletin (2027 not published at verification); re-diff on release.
