@@ -444,7 +444,17 @@
    "chemical-thermodynamics", "solutions", "equilibrium", "redox-electrochemistry",
    "chemical-kinetics", "periodicity",
    "matrices-determinants", "permutations-combinations", "sequence-series",
-   "integral-calculus", "coordinate-geometry"].forEach(function (s) {
+   "integral-calculus", "coordinate-geometry",
+   "properties-of-solids-liquids", "thermodynamics", "kinetic-theory-of-gases",
+   "electrostatics", "current-electricity", "magnetic-effects",
+   "electromagnetic-induction-ac", "electromagnetic-waves", "optics",
+   "dual-nature", "atoms-nuclei", "electronic-devices", "experimental-skills",
+   "p-block", "d-f-block", "coordination-compounds",
+   "purification-characterisation", "organic-basics-goc", "hydrocarbons",
+   "haloalkanes-haloarenes", "organic-oxygen", "organic-nitrogen",
+   "biomolecules", "practical-chemistry",
+   "binomial-theorem", "differential-equations", "three-dimensional-geometry",
+   "vector-algebra", "statistics-probability"].forEach(function (s) {
     var u = M.find(function (x) { return x.slug === s; });
     if (u) u.status = "deep";
   });

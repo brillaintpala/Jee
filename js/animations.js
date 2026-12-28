@@ -210,7 +210,83 @@
     loop(s, null);
   }
 
-  var REG = { projectile: projectile, shm: shm, argand: argand, tangent: tangent, area: area };
+  /* Convex lens: object distance slider, principal rays, real image (u > f). */
+  function lens(box) {
+    var s = setup(box, "Convex lens lab — move the object, watch the real image move and resize",
+      slider(s, "lu", "Object distance u (cm)", 22, 60, 35) + slider(s, "lf", "Focal length f (cm)", 12, 24, 18),
+      "Ray through centre goes straight; ray parallel to axis bends through the far focal point.");
+    s.width = s.fit();
+    var uEl = bindVal(s, "lu"), fEl = bindVal(s, "lf");
+    s.draw = function () {
+      var u = +uEl.value, f = +fEl.value;
+      if (u <= f) u = f + 1;
+      var v = 1 / (1 / f - 1 / u); // lens formula, real-positive convention
+      var m = v / u;
+      var W = s.width, ctx = s.ctx; ctx.clearRect(0, 0, W, 280);
+      var scale = Math.min((W - 90) / Math.max(u + v, 1), 150 / 24);
+      var cx = 70 + u * scale, axisY = 150, hObj = 64, hImg = hObj * m;
+      if (hImg > 105) hImg = 105;
+      ctx.strokeStyle = "#94a3b8"; ctx.beginPath(); ctx.moveTo(16, axisY); ctx.lineTo(W - 16, axisY); ctx.stroke();
+      /* lens */
+      ctx.strokeStyle = "#2563eb"; ctx.lineWidth = 2; ctx.beginPath();
+      ctx.moveTo(cx, axisY - 105); ctx.lineTo(cx, axisY + 105); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx - 7, axisY - 105); ctx.lineTo(cx, axisY - 118); ctx.lineTo(cx + 7, axisY - 105); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx - 7, axisY + 105); ctx.lineTo(cx, axisY + 118); ctx.lineTo(cx + 7, axisY + 105); ctx.stroke(); ctx.lineWidth = 1;
+      /* focal points */
+      ctx.fillStyle = "#64748b"; ctx.font = "11px system-ui";
+      [cx - f * scale, cx + f * scale].forEach(function (fx) { ctx.beginPath(); ctx.arc(fx, axisY, 3, 0, 7); ctx.fill(); });
+      ctx.fillText("F", cx - f * scale - 3, axisY - 8); ctx.fillText("F", cx + f * scale - 3, axisY - 8);
+      var ox = cx - u * scale, ix = cx + v * scale;
+      /* rays from object tip */
+      ctx.strokeStyle = "#dc2626";
+      ctx.beginPath(); ctx.moveTo(ox, axisY - hObj); ctx.lineTo(cx, axisY - hObj); ctx.lineTo(ix, axisY - hImg); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(ox, axisY - hObj); ctx.lineTo(cx, axisY); ctx.lineTo(ix, axisY - hImg); ctx.stroke();
+      /* arrows */
+      ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(ox, axisY); ctx.lineTo(ox, axisY - hObj); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(ix, axisY); ctx.lineTo(ix, axisY - hImg); ctx.stroke(); ctx.lineWidth = 1;
+      ctx.fillStyle = "#334155";
+      ctx.fillText("object", ox - 12, axisY - hObj - 8); ctx.fillText("image (inverted)", ix - 24, axisY - hImg - 8);
+      s.readout.textContent = "u = " + u + " cm, f = " + f + " cm → 1/f = 1/v + 1/u gives v = " + v.toFixed(1) + " cm, magnification m = −v/u = " + (-m).toFixed(2) + " (inverted, " + (m > 1 ? "enlarged" : m < 1 ? "diminished" : "same size") + "). At u = 2f the image is same-size at v = 2f; u → f sends v → ∞.";
+    };
+    loop(s, null);
+  }
+
+  /* Vector dot/cross explorer: angle slider, projections and areas live. */
+  function vectors(box) {
+    var s = setup(box, "Dot & cross products — one angle controls both",
+      slider(s, "va", "Angle θ between a and b (°)", 0, 180, 55),
+      "a·b = |a||b|cosθ (projection × length); |a×b| = |a||b|sinθ (parallelogram area).");
+    s.width = s.fit();
+    var aEl = bindVal(s, "va");
+    s.draw = function () {
+      var th = +aEl.value * Math.PI / 180, A = 3, B = 4;
+      var W = s.width, ctx = s.ctx; ctx.clearRect(0, 0, W, 280);
+      var ox = 90, oy = 190, unit = 34;
+      var ax = ox + A * unit, ay = oy;
+      var bx = ox + B * unit * Math.cos(th), by = oy - B * unit * Math.sin(th);
+      /* parallelogram */
+      ctx.fillStyle = "rgba(37,99,235,.12)";
+      ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ax, ay); ctx.lineTo(ax + bx - ox, ay + by - oy); ctx.lineTo(bx, by); ctx.closePath(); ctx.fill();
+      /* projection of b on a */
+      var proj = B * Math.cos(th);
+      ctx.strokeStyle = "#94a3b8"; ctx.setLineDash([4, 4]);
+      ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(ox + proj * unit, oy); ctx.stroke(); ctx.setLineDash([]);
+      ctx.strokeStyle = "#2563eb"; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ax, ay); ctx.stroke();
+      ctx.strokeStyle = "#dc2626";
+      ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(bx, by); ctx.stroke(); ctx.lineWidth = 1;
+      /* angle arc */
+      ctx.strokeStyle = "#64748b"; ctx.beginPath(); ctx.arc(ox, oy, 26, 0, -th, true); ctx.stroke();
+      ctx.fillStyle = "#334155"; ctx.font = "13px system-ui";
+      ctx.fillText("a (|a|=3)", ax - 30, oy + 20); ctx.fillText("b (|b|=4)", bx - 10, by - 10);
+      ctx.fillText("θ", ox + 32, oy - 6);
+      var dot = A * B * Math.cos(th), cross = A * B * Math.sin(th);
+      s.readout.textContent = "θ = " + aEl.value + "° → a·b = 3·4·cosθ = " + dot.toFixed(2) + " (negative past 90°: obtuse), |a×b| = 3·4·sinθ = " + cross.toFixed(2) + " (parallelogram area; zero at 0°/180°, max at 90°). Check: (a·b)² + |a×b|² = " + (dot * dot + cross * cross).toFixed(1) + " = (|a||b|)² = 144.";
+    };
+    loop(s, null);
+  }
+
+  var REG = { projectile: projectile, shm: shm, argand: argand, tangent: tangent, area: area, lens: lens, vectors: vectors };
   g.JEE_ANIMATIONS = REG;
   g.JEE_INIT_ANIMS = function (root) {
     (root || document).querySelectorAll("[data-anim]").forEach(function (box) {

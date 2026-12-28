@@ -2,7 +2,7 @@
 
 A JEE Main (Paper 1) learning platform for Physics, Chemistry and Mathematics — textbook-style notes with derivations, interactive animations, original practice questions, verified video lectures, and offline progress tracking. Built around a machine-readable syllabus manifest mapped unit-by-unit to the **official NTA syllabus**.
 
-> **Status (2026-12-28):** foundation milestone. The full official scope (54 units, 312 subtopics) is published as checkable foundation pages; **25 deep chapters** have complete notes + formula sheets + misconceptions + original practice. Coverage is always shown honestly in-app. See `CONTENT_AUDIT.md` and `TASK_LEDGER.md`.
+> **Status (2026-12-28):** syllabus coverage complete — all **54 units (312 subtopics)** have deep notes, formula sheets, misconceptions and 3 original practice questions each (162 total), measured against the official NTA manifest. Lecture curation (7 verified links) and deployment verification are ongoing; see `CONTENT_AUDIT.md` and `TASK_LEDGER.md`.
 
 ## What's inside
 

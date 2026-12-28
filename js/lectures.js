@@ -41,6 +41,33 @@
       scope: "Physics thermodynamics one-shot/notes (per search-result title)",
       level: "Revision", verified: "2026-12-28 via web search result",
       notes: "Older (2020) video predating the rationalised syllabus — cross-check coverage against the current Thermodynamics + Kinetic Theory units in the manifest before relying on it; treat as revision support, not the sole source."
+    },
+    {
+      chapter: "electrostatics", title: "Complete ELECTROSTATIC in One Shot || All Concepts & PYQ's || JEE Main",
+      teacher: "Manish Singh Tak (per search-result snippet; confirm on video page)", channel: "Physics Wallah",
+      language: "Hindi/Hinglish (typical for channel; confirm on video page)", durationMin: null,
+      published: "2026-02-21 (per search result)", url: "https://www.youtube.com/watch?v=C9XTw_YuRxc",
+      scope: "Full electrostatics one-shot with concepts & PYQs (per title)",
+      level: "First learning / revision", verified: "2026-12-28 via web search result",
+      notes: "Capacitors are also covered in separate PW 'one shot' videos in the same series (per search results); pair with the Electrostatics chapter notes here."
+    },
+    {
+      chapter: "optics", title: "Complete OPTICS in One Shot || All Concepts & PYQ's || JEE Main",
+      teacher: "Manish Singh Tak", channel: "Physics Wallah",
+      language: "Hindi/Hinglish (typical for channel; confirm on video page)", durationMin: null,
+      published: "2026-02-24 (per search result)", url: "https://www.youtube.com/watch?v=WUpqCGtZkBE",
+      scope: "Complete optics one-shot (per title); verify ray vs wave optics split on the video page",
+      level: "First learning / revision", verified: "2026-12-28 via web search result",
+      notes: "The Optics unit here spans ray + wave optics + instruments; check timestamps on the video page for the section you need."
+    },
+    {
+      chapter: "equilibrium", title: "Chemical Equilibrium Class 11 | One Shot | JEE Main & Advanced | Mohit Ryan Sir",
+      teacher: "Mohit Ryan Sir", channel: "— (see video page)",
+      language: "Hindi/Hinglish (typical for such lectures; confirm on video page)", durationMin: null,
+      published: "2023-08-22 (per search result)", url: "https://www.youtube.com/watch?v=um79w3u4DTw",
+      scope: "Chemical equilibrium full chapter one-shot (per title)",
+      level: "First learning / revision", verified: "2026-12-28 via web search result",
+      notes: "Titled for JEE Main & Advanced; cross-check ionic-equilibrium depth against the current Main unit (buffer/Ksp/pH sections in the chapter notes)."
     }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

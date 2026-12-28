@@ -16,7 +16,7 @@
       "Chemistry": 20,
       "Mathematics": 14
     },
-    "deepChapters": 25
+    "deepChapters": 54
   },
   "statusLegend": {
     "deep": "Full textbook notes published in js/chapters.js",
@@ -210,7 +210,7 @@
         "Class 11 Ch.10 Mechanical Properties of Fluids",
         "Class 11 Ch.11 Thermal Properties of Matter"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -235,7 +235,7 @@
       "ncert": [
         "Class 11 Ch.12 Thermodynamics"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -261,7 +261,7 @@
       "ncert": [
         "Class 11 Ch.13 Kinetic Theory"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -321,7 +321,7 @@
         "Class 12 Ch.1 Electric Charges and Fields",
         "Class 12 Ch.2 Electrostatic Potential and Capacitance"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -348,7 +348,7 @@
       "ncert": [
         "Class 12 Ch.3 Current Electricity"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -376,7 +376,7 @@
         "Class 12 Ch.4 Moving Charges and Magnetism",
         "Class 12 Ch.5 Magnetism and Matter"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -404,7 +404,7 @@
         "Class 12 Ch.6 Electromagnetic Induction",
         "Class 12 Ch.7 Alternating Current"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -427,7 +427,7 @@
       "ncert": [
         "Class 12 Ch.8 Electromagnetic Waves"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -458,7 +458,7 @@
         "Class 12 Ch.9 Ray Optics and Optical Instruments",
         "Class 12 Ch.10 Wave Optics"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -482,7 +482,7 @@
       "ncert": [
         "Class 12 Ch.11 Dual Nature of Radiation and Matter"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -509,7 +509,7 @@
         "Class 12 Ch.12 Atoms",
         "Class 12 Ch.13 Nuclei"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -534,7 +534,7 @@
       "ncert": [
         "Class 12 Ch.14 Semiconductor Electronics"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -569,7 +569,7 @@
       "ncert": [
         "NCERT laboratory activities mapped unit-wise in the official syllabus list"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -831,7 +831,7 @@
       "ncert": [
         "Class 12 Ch.7 The p-Block Elements"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -858,7 +858,7 @@
       "ncert": [
         "Class 12 Ch.8 The d- and f-Block Elements"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -885,7 +885,7 @@
       "ncert": [
         "Class 12 Ch.9 Coordination Compounds"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -909,7 +909,7 @@
       "ncert": [
         "Class 11 Ch.12 Organic Chemistry – Basic Principles and Techniques"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -937,7 +937,7 @@
       "ncert": [
         "Class 11 Ch.12 Organic Chemistry – Basic Principles and Techniques"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -962,7 +962,7 @@
       "ncert": [
         "Class 11 Ch.13 Hydrocarbons"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -986,7 +986,7 @@
       "ncert": [
         "Class 12 Ch.10 Haloalkanes and Haloarenes"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1012,7 +1012,7 @@
         "Class 12 Ch.11 Alcohols, Phenols and Ethers",
         "Class 12 Ch.12 Aldehydes, Ketones and Carboxylic Acids"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1035,7 +1035,7 @@
       "ncert": [
         "Class 12 Ch.13 Amines"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1060,7 +1060,7 @@
       "ncert": [
         "Class 12 Ch.14 Biomolecules"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1087,7 +1087,7 @@
       "ncert": [
         "Class 12 Ch.15 Practical Chemistry (NCERT exercises)"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1207,7 +1207,7 @@
       "ncert": [
         "Class 11 Ch.8 Binomial Theorem"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1309,7 +1309,7 @@
       "ncert": [
         "Class 12 Ch.9 Differential Equations"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1360,7 +1360,7 @@
       "ncert": [
         "Class 12 Ch.11 Three Dimensional Geometry"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1383,7 +1383,7 @@
       "ncert": [
         "Class 12 Ch.10 Vector Algebra"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],
@@ -1409,7 +1409,7 @@
         "Class 11 Ch.14 Statistics",
         "Class 12 Ch.13 Probability"
       ],
-      "status": "foundation",
+      "status": "deep",
       "sources": [
         "NTA JEE Main syllabus (2026), Paper 1 — official PDF via jeemain.nta.nic.in"
       ],

@@ -5,8 +5,16 @@ const chapters = require("../js/chapters.js");
 require("../js/chapters-part2.js");
 require("../js/chapters-part3.js");
 require("../js/chapters-part4.js");
+require("../js/chapters-part5.js");
+require("../js/chapters-part6.js");
+require("../js/chapters-part7.js");
+require("../js/chapters-part8.js");
+require("../js/chapters-part9.js");
+require("../js/chapters-part10.js");
 const questions = require("../js/questions.js");
 require("../js/questions-part2.js");
+require("../js/questions-part3.js");
+require("../js/questions-part4.js");
 const lectures = require("../js/lectures.js");
 
 let passed = 0;

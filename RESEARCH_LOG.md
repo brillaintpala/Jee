@@ -69,3 +69,8 @@ The master prompt (§16) lists 25 reference resources. Design principles from §
 ## 8. Lecture additions (milestone 2)
 
 - Thermodynamics (Physics), Physics Wallah one-shot notes video `yYkyM2sIqBc` (search-dated 2020-09-30) added **with an explicit age/scope caveat** in `js/lectures.js`. A PW Matrices candidate was rejected: results were Advanced-targeted PYQ sessions or aggregation pages without a verifiable Main-syllabus watch link.
+
+## 9. Milestone 3 additions (2026-12-28)
+
+- Completed deep notes for the final 29 units (Physics: properties of solids/liquids, thermodynamics, KTG, electrostatics, current, magnetic effects, EMI/AC, EM waves, optics, dual nature, atoms/nuclei, electronic devices, experimental skills; Chemistry: p/d/f-block, coordination, purification, GOC, hydrocarbons, halo-compounds, oxygen/nitrogen organics, biomolecules, practical chemistry; Mathematics: binomial, differential equations, 3D geometry, vectors, statistics/probability). All original, written against the manifest subtopics.
+- Lectures added from search verification: Electrostatics (PW, C9XTw_YuRxc), Optics (PW, WUpqCGtZkBE), Chemical Equilibrium (um79w3u4DTw). Duration/language fields left unverified where the snippet did not confirm them.

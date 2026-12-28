@@ -34,3 +34,12 @@ All **19 checks passed**:
 - Figma: credentials validate; team-folder listing denied (Invalid scope) — UI v2 therefore built from `design/design-tokens.json` + `docs/FIGMA_UI_NOTES.md`; file-scoped Figma reads remain available once a file link is shared. No Figma content was copied.
 - Rejected lecture candidate: PW Matrices search surfaced Advanced-focused/PYQ-only material — not added (would mislabel Main coverage).
 - Still pending (unchanged): Lighthouse on deployed URL, real-device walkthrough, visual KaTeX check per formula, hash-routing SEO limitation (SSG planned).
+
+## Milestone 3 — Syllabus completion (2026-12-28)
+
+- Deep chapters: **54/54** (added the final 29: Physics 13, Chemistry 11, Maths 5). Manifest export confirms 54 deep.
+- Questions: **162** (3/chapter). Tests enforce mapping, options/answer validity, hint+solution+wrong-route, uniqueness, non-PYQ labelling.
+- Formulas brace-checked: **255**. All `js/*.js` syntax-clean.
+- Animations: 7 (added convex-lens lab and dot/cross explorer).
+- Lectures: 7 verified (added Electrostatics PW C9XTw_YuRxc, Optics PW WUpqCGtZkBE, Chemical Equilibrium um79w3u4DTw — each with scope/caveat notes; durations unverified → shown as "—").
+- Remaining honest gaps: per-chapter lecture curation for 47 chapters, PYQ ingestion (needs verified keys), NTA 2027 re-diff, Lighthouse + device pass, SSG for SEO. None are silently claimed done.

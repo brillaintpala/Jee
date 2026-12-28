@@ -14,11 +14,12 @@
   var ANIM_FOR = {
     "kinematics": "projectile", "oscillations-waves": "shm",
     "complex-numbers-quadratics": "argand", "limits-continuity-differentiability": "tangent",
-    "integral-calculus": "area"
+    "integral-calculus": "area", "optics": "lens", "vector-algebra": "vectors"
   };
   var ANIM_LABEL = {
     projectile: "Projectile motion lab", shm: "SHM lab",
-    argand: "Argand plane lab", tangent: "Tangent explorer", area: "Integral-as-area lab"
+    argand: "Argand plane lab", tangent: "Tangent explorer", area: "Integral-as-area lab",
+    lens: "Convex lens lab", vectors: "Dot & cross explorer"
   };
 
   /* ---------- persistent personal state ---------- */

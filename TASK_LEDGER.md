@@ -8,7 +8,7 @@ _Rules from the master prompt (§19–20): coverage is measured against `SYLLABU
 - [x] Official NTA syllabus obtained and read unit-by-unit (Paper 1, 2026 bulletin, verified 2026-12-28)
 - [x] Master syllabus manifest created (54 units, 312 subtopics, prerequisites, NCERT mapping)
 - [ ] Structured review of the 25 reference websites (§16 list) — strengths/weaknesses/what to learn
-- [ ] Per-chapter research records (claims verified, conflicts, corrections) as deep chapters are written
+- [ ] Per-chapter research records (claims verified, conflicts, corrections) — rolling review now that all chapters exist
 
 ## Phase 2 — Foundation (done this milestone)
 - [x] Static, dependency-light architecture: HTML/CSS/vanilla JS, no build step (fast on low-end devices, GitHub-Pages-ready)
@@ -18,11 +18,12 @@ _Rules from the master prompt (§19–20): coverage is measured against `SYLLABU
 - [x] Mathematical rendering via KaTeX (CDN) with offline text fallback; brace-balance tests
 - [x] Search across chapter titles and subtopics
 
-## Phase 3 — Educational content (in progress: 25 / 54 deep)
+## Phase 3 — Educational content (COMPLETE 2026-12-28: 54 / 54 deep — pending only per-chapter verification re-reads as chapters are reviewed)
 Deep chapters published (full notes + formula sheet + misconceptions + summary):
 Units & Measurements · Kinematics · Laws of Motion · Some Basic Concepts · Atomic Structure · Chemical Bonding · Sets/Relations/Functions · Complex Numbers & Quadratics · Limits/Continuity/Differentiability · Trigonometry · Work-Energy-Power · Rotational Motion · Gravitation · Oscillations & Waves · Chemical Thermodynamics · Solutions · Equilibrium · Redox & Electrochemistry · Chemical Kinetics · Periodicity · Matrices & Determinants · Permutations & Combinations · Sequence & Series · Integral Calculus · Coordinate Geometry.
 
-- [ ] Deep notes for the remaining 29 units (their foundation pages with official scope + checklist are live and labelled)
+- [x] Deep notes for all 54 units (batches in js/chapters*.js; enforced by tests)
+- [ ] Per-chapter verification re-reads against NCERT mapping (rolling review)
 - [x] UI v2 design system from Figma-style tokens (`design/design-tokens.json`, `docs/FIGMA_UI_NOTES.md`, `css/styles.css` rewrite) — Figma file access pending a shared file link (connector denied team-folder listing, Invalid scope)
 - [ ] Recreate/verify tokens+components inside Figma once a file link is provided
 - [ ] Worked-example and graph coverage review per chapter against NCERT mapping
@@ -30,10 +31,11 @@ Units & Measurements · Kinematics · Laws of Motion · Some Basic Concepts · A
 
 ## Phase 4 — Interactive learning (foundation done)
 - [x] Animations: projectile lab, SHM lab, Argand-plane lab, tangent explorer, integral-as-area lab (`js/animations.js`) — sliders, play/pause/reset, live values, reduced-motion starts paused
-- [x] Original question bank: 75 questions (3 per deep chapter) with hints, solutions, wrong-route explanations
+- [x] Original question bank: 162 questions (3 per chapter × 54) with hints, solutions, wrong-route explanations
 - [x] Question modes: chapter practice (in-page) + mixed/subject/chapter practice engine
-- [x] Verified lecture links (4: Kinematics ×2, Rotational ×1, Thermodynamics ×1 with 2020-age caveat) with “research pending” elsewhere — no fabricated links
-- [ ] Animations for remaining visual topics (fields, optics, thermo, bonding/MO, conics, integration-as-area…)
+- [x] Verified lecture links (7: Kinematics ×2, Rotational, Thermodynamics*, Electrostatics, Optics, Equilibrium — *caveated) with “research pending” elsewhere — no fabricated links
+- [x] Additional labs: integral-as-area, convex lens, dot/cross explorer (7 total)
+- [ ] More labs as enhancement: E-field maps, conics, bonding/MO visuals, thermo P–V explorer
 - [ ] Lecture-based original notes/quizzes and flashcards from lectures (requires watching/recorded scope per lecture)
 - [ ] Genuine PYQs with verified answer keys (source-recorded per §4 of RESEARCH_LOG)
 
